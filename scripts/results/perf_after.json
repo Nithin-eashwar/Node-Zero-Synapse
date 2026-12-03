@@ -1,0 +1,30 @@
+[
+ {
+  "label": "after-bytecache",
+  "repo": "C:\\Users\\Nithin\\synapse-eval\\repos\\sphinx",
+  "entities": 5254,
+  "edges": 4952,
+  "parse_s": 1.34,
+  "build_graph_s": 5.05,
+  "api_startup_s": 7.84,
+  "get_graph_s": 0.01,
+  "get_graph_condensed_s": 0.01,
+  "blast_first_s": 5.598,
+  "blast_median_s": 0.0048,
+  "blast_max_s": 0.0104
+ },
+ {
+  "label": "after-bytecache",
+  "repo": "C:\\Users\\Nithin\\synapse-eval\\repos\\astropy",
+  "entities": 7046,
+  "edges": 7427,
+  "parse_s": 2.42,
+  "build_graph_s": 14.25,
+  "api_startup_s": 11.66,
+  "get_graph_s": 0.009,
+  "get_graph_condensed_s": 0.007,
+  "blast_first_s": 5.118,
+  "blast_median_s": 0.0061,
+  "blast_max_s": 0.0142
+ }
+]

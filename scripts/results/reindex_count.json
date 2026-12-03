@@ -1,0 +1,34 @@
+[
+ {
+  "repo": "C:\\Users\\Nithin\\synapse-eval\\repos\\astropy",
+  "entities": 7046,
+  "unique_texts": 7041,
+  "files": 485,
+  "largest_file": {
+   "file": "astropy\\io\\votable\\tree.py",
+   "entities_in_file": 161,
+   "re_embedded": 161
+  },
+  "median_file": {
+   "file": "astropy\\table\\mixins\\dask.py",
+   "entities_in_file": 6,
+   "re_embedded": 6
+  }
+ },
+ {
+  "repo": "C:\\Users\\Nithin\\synapse-eval\\repos\\sphinx",
+  "entities": 5254,
+  "unique_texts": 5254,
+  "files": 225,
+  "largest_file": {
+   "file": "sphinx\\domains\\cpp\\_ast.py",
+   "entities_in_file": 659,
+   "re_embedded": 659
+  },
+  "median_file": {
+   "file": "sphinx\\builders\\xml.py",
+   "entities_in_file": 10,
+   "re_embedded": 10
+  }
+ }
+]

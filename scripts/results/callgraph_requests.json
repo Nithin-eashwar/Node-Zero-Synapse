@@ -1,0 +1,505 @@
+{
+  "repo": "C:\\Users\\Nithin\\synapse-eval\\repos\\requests\\src\\requests",
+  "entities": 274,
+  "oracle": {
+    "call_sites_in_functions": 869,
+    "oracle_in_repo": 257,
+    "oracle_external_or_other": 572,
+    "edges": 229
+  },
+  "resolvers": {
+    "legacy": {
+      "precision": 0.7203,
+      "recall": 0.8996,
+      "f1": 0.8,
+      "tp": 206,
+      "predicted": 286,
+      "oracle": 229,
+      "resolution_stats": {
+        "resolver": "legacy",
+        "resolved": 340,
+        "ambiguous_dropped": 0,
+        "unresolved": 530
+      },
+      "false_positive_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.request",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.update"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:SessionRedirectMixin.resolve_redirects",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\adapters.py:BaseAdapter.send"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\auth.py:HTTPDigestAuth.handle_401",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\api.py:get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.__exit__",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\adapters.py:BaseAdapter.close"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\structures.py:LookupDict.__getitem__",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\api.py:get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\structures.py:CaseInsensitiveDict.__repr__",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.items"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:SessionRedirectMixin.resolve_redirects",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:SupportsRead.read"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.get",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\api.py:request"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\structures.py:CaseInsensitiveDict.__iter__",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.values"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.post",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\api.py:request"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:PreparedRequest.prepare_headers",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.items"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\structures.py:CaseInsensitiveDict.lower_items",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.items"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:create_cookie",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.update"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.close",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.values"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\structures.py:LookupDict.get",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\api.py:get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.set",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\api.py:get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:Response.iter_content",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:SupportsRead.read"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:merge_setting",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.update"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.__setstate__",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.items"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\utils.py:extract_zipped_paths",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\adapters.py:BaseAdapter.close"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\utils.py:parse_dict_header",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\utils.py:parse_list_header"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\utils.py:get_netrc_auth",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\api.py:get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:merge_setting",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.items"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:MockRequest.get_header",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\api.py:get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:merge_cookies",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.set_cookie"
+        ]
+      ],
+      "missed_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\exceptions.py:JSONDecodeError.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\exceptions.py:RequestException.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\auth.py:HTTPDigestAuth.handle_401",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:Response.close"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.get",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.request"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.prepare_request",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:PreparedRequest.prepare"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.request",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.send"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\utils.py:to_key_val_list",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:SupportsItems.items"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.head",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.request"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.patch",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.request"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:PreparedRequest.copy",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\structures.py:CaseInsensitiveDict.copy"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.delete",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.request"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:SessionRedirectMixin.resolve_redirects",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:SessionRedirectMixin.send"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:SessionRedirectMixin.resolve_redirects",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:PreparedRequest.copy"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.__exit__",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.close"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:Response.__exit__",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:Response.close"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:SessionRedirectMixin.resolve_redirects",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:Response.close"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\help.py:main",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\help.py:info"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\api.py:request",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.request"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.options",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.request"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:Request.prepare",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:PreparedRequest.prepare"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.post",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.request"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\utils.py:dict_to_sequence",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:SupportsItems.items"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\auth.py:HTTPDigestAuth.handle_401",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\adapters.py:HTTPAdapter.send"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.put",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.request"
+        ]
+      ]
+    },
+    "scoped": {
+      "precision": 0.9206,
+      "recall": 0.8603,
+      "f1": 0.8894,
+      "tp": 197,
+      "predicted": 214,
+      "oracle": 229,
+      "resolution_stats": {
+        "resolver": "scoped",
+        "resolved": 244,
+        "ambiguous_dropped": 72,
+        "unresolved": 554
+      },
+      "false_positive_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\structures.py:CaseInsensitiveDict.copy",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.values"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.request",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.update"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:_copy_cookie_jar",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.set_cookie"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:SessionRedirectMixin.resolve_redirects",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:SupportsRead.read"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:create_cookie",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.update"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\structures.py:CaseInsensitiveDict.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.update"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\auth.py:HTTPDigestAuth.handle_401",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:PreparedRequest.prepare_cookies"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\structures.py:CaseInsensitiveDict.__iter__",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.values"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.close",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.values"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:Response.iter_content",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:SupportsRead.read"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:merge_cookies",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.set_cookie"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\utils.py:extract_zipped_paths",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:SupportsRead.read"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:create_cookie",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.set"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:PreparedRequest.prepare_auth",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.update"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\adapters.py:HTTPAdapter.close",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.values"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.__setstate__",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.update"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:merge_setting",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.update"
+        ]
+      ],
+      "missed_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\utils.py:to_key_val_list",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:SupportsItems.items"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\adapters.py:HTTPAdapter.request_url",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:is_prepared"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:merge_cookies",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:cookiejar_from_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:Response.json",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\exceptions.py:JSONDecodeError"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\utils.py:add_dict_to_cookiejar",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:cookiejar_from_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.send",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:is_prepared"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\utils.py:dict_to_sequence",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:SupportsItems.items"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:merge_setting",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\utils.py:to_key_val_list"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\exceptions.py:JSONDecodeError.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\exceptions.py:RequestException.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:SessionRedirectMixin.rebuild_auth",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:is_prepared"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\auth.py:HTTPDigestAuth.handle_401",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\adapters.py:HTTPAdapter.send"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.prepare_request",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:cookiejar_from_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:SessionRedirectMixin.resolve_redirects",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:PreparedRequest.copy"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:cookiejar_from_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:SessionRedirectMixin.resolve_redirects",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:Response.close"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:Response.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:cookiejar_from_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\adapters.py:HTTPAdapter.get_connection_with_tls_context",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:is_prepared"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.prepare_request",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:PreparedRequest.prepare"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:PreparedRequest.prepare_cookies",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:cookiejar_from_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.request",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:is_prepared"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\api.py:request",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.request"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:Response.iter_content",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\utils.py:iter_slices"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:SessionRedirectMixin.rebuild_proxies",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:is_prepared"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\adapters.py:HTTPAdapter.send",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:is_prepared"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:Response.iter_content",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\exceptions.py:SSLError"
+        ]
+      ]
+    },
+    "typed": {
+      "precision": 0.9868,
+      "recall": 0.9825,
+      "f1": 0.9847,
+      "tp": 225,
+      "predicted": 228,
+      "oracle": 229,
+      "resolution_stats": {
+        "resolver": "typed",
+        "resolved": 228,
+        "ambiguous_dropped": 0,
+        "unresolved": 0,
+        "python": {
+          "call_sites": 870,
+          "unresolved": 603,
+          "typed": 253,
+          "fallback_unique_name": 6,
+          "known_type_external_method": 8
+        }
+      },
+      "false_positive_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\auth.py:HTTPDigestAuth.handle_401",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:PreparedRequest.prepare_cookies"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:merge_cookies",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.set_cookie"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:_copy_cookie_jar",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\cookies.py:RequestsCookieJar.set_cookie"
+        ]
+      ],
+      "missed_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\utils.py:dict_to_sequence",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:SupportsItems.items"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.send",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\adapters.py:BaseAdapter.send"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\auth.py:HTTPDigestAuth.handle_401",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\adapters.py:HTTPAdapter.send"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\utils.py:to_key_val_list",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:SupportsItems.items"
+        ]
+      ]
+    },
+    "typed-strict": {
+      "precision": 1.0,
+      "recall": 0.9782,
+      "f1": 0.989,
+      "tp": 224,
+      "predicted": 224,
+      "oracle": 229,
+      "resolution_stats": {
+        "resolver": "typed-strict",
+        "resolved": 224,
+        "ambiguous_dropped": 0,
+        "unresolved": 0,
+        "python": {
+          "call_sites": 870,
+          "unresolved": 609,
+          "typed": 253,
+          "known_type_external_method": 8
+        }
+      },
+      "false_positive_samples": [],
+      "missed_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:Session.send",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\adapters.py:BaseAdapter.send"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\utils.py:to_key_val_list",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:SupportsItems.items"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\auth.py:HTTPDigestAuth.handle_401",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\adapters.py:HTTPAdapter.send"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\sessions.py:SessionRedirectMixin.resolve_redirects",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\models.py:PreparedRequest.prepare_cookies"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\utils.py:dict_to_sequence",
+          "C:/Users/Nithin/synapse-eval/repos/requests/src/requests\\_types.py:SupportsItems.items"
+        ]
+      ]
+    }
+  },
+  "seconds": 24.4
+}

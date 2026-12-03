@@ -1,0 +1,4979 @@
+[
+ {
+  "instance_id": "astropy__astropy-12907",
+  "repo": "astropy/astropy",
+  "gold": "astropy/modeling/separable.py",
+  "entities": 6268,
+  "files": 405,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "bm25_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 6268,
+    "embedded": 6268,
+    "cached": 0
+   },
+   "code": {
+    "total": 6268,
+    "embedded": 6268,
+    "cached": 0
+   }
+  },
+  "seconds": 212.3
+ },
+ {
+  "instance_id": "astropy__astropy-14182",
+  "repo": "astropy/astropy",
+  "gold": "astropy/io/ascii/rst.py",
+  "entities": 6342,
+  "files": 418,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.008928571428571428,
+    "rank": 112
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.058823529411764705,
+    "rank": 17
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.058823529411764705,
+    "rank": 17
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.012658227848101266,
+    "rank": 79
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.14285714285714285,
+    "rank": 7
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 6342,
+    "embedded": 1219,
+    "cached": 5123
+   },
+   "code": {
+    "total": 6342,
+    "embedded": 4114,
+    "cached": 2228
+   }
+  },
+  "seconds": 126.8
+ },
+ {
+  "instance_id": "astropy__astropy-14365",
+  "repo": "astropy/astropy",
+  "gold": "astropy/io/ascii/qdp.py",
+  "entities": 6407,
+  "files": 422,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 6407,
+    "embedded": 702,
+    "cached": 5705
+   },
+   "code": {
+    "total": 6407,
+    "embedded": 1414,
+    "cached": 4993
+   }
+  },
+  "seconds": 58.8
+ },
+ {
+  "instance_id": "astropy__astropy-14995",
+  "repo": "astropy/astropy",
+  "gold": "astropy/nddata/mixins/ndarithmetic.py",
+  "entities": 6358,
+  "files": 402,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.14285714285714285,
+    "rank": 7
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 6358,
+    "embedded": 398,
+    "cached": 5960
+   },
+   "code": {
+    "total": 6358,
+    "embedded": 472,
+    "cached": 5886
+   }
+  },
+  "seconds": 28.3
+ },
+ {
+  "instance_id": "astropy__astropy-6938",
+  "repo": "astropy/astropy",
+  "gold": "astropy/io/fits/fitsrec.py",
+  "entities": 4955,
+  "files": 315,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.058823529411764705,
+    "rank": 17
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.25,
+    "rank": 4
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.041666666666666664,
+    "rank": 24
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4955,
+    "embedded": 2383,
+    "cached": 2572
+   },
+   "code": {
+    "total": 4955,
+    "embedded": 2759,
+    "cached": 2196
+   }
+  },
+  "seconds": 109.8
+ },
+ {
+  "instance_id": "astropy__astropy-7746",
+  "repo": "astropy/astropy",
+  "gold": "astropy/wcs/wcs.py",
+  "entities": 5100,
+  "files": 324,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.05,
+    "rank": 20
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 5100,
+    "embedded": 371,
+    "cached": 4729
+   },
+   "code": {
+    "total": 5100,
+    "embedded": 482,
+    "cached": 4618
+   }
+  },
+  "seconds": 28.3
+ },
+ {
+  "instance_id": "mwaskom__seaborn-2848",
+  "repo": "mwaskom/seaborn",
+  "gold": "seaborn/_oldcore.py",
+  "entities": 757,
+  "files": 47,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "hybrid_rerank": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 757,
+    "embedded": 757,
+    "cached": 0
+   },
+   "code": {
+    "total": 757,
+    "embedded": 757,
+    "cached": 0
+   }
+  },
+  "seconds": 28.2
+ },
+ {
+  "instance_id": "mwaskom__seaborn-3010",
+  "repo": "mwaskom/seaborn",
+  "gold": "seaborn/_stats/regression.py",
+  "entities": 799,
+  "files": 46,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.034482758620689655,
+    "rank": 29
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 799,
+    "embedded": 223,
+    "cached": 576
+   },
+   "code": {
+    "total": 799,
+    "embedded": 259,
+    "cached": 540
+   }
+  },
+  "seconds": 12.2
+ },
+ {
+  "instance_id": "mwaskom__seaborn-3190",
+  "repo": "mwaskom/seaborn",
+  "gold": "seaborn/_core/scales.py",
+  "entities": 827,
+  "files": 51,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.1111111111111111,
+    "rank": 9
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.05,
+    "rank": 20
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.05263157894736842,
+    "rank": 19
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.16666666666666666,
+    "rank": 6
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.16666666666666666,
+    "rank": 6
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.125,
+    "rank": 8
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 827,
+    "embedded": 110,
+    "cached": 717
+   },
+   "code": {
+    "total": 827,
+    "embedded": 135,
+    "cached": 692
+   }
+  },
+  "seconds": 7.8
+ },
+ {
+  "instance_id": "mwaskom__seaborn-3407",
+  "repo": "mwaskom/seaborn",
+  "gold": "seaborn/axisgrid.py",
+  "entities": 851,
+  "files": 51,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 851,
+    "embedded": 137,
+    "cached": 714
+   },
+   "code": {
+    "total": 851,
+    "embedded": 161,
+    "cached": 690
+   }
+  },
+  "seconds": 8.4
+ },
+ {
+  "instance_id": "pallets__flask-4045",
+  "repo": "pallets/flask",
+  "gold": "src/flask/blueprints.py",
+  "entities": 345,
+  "files": 23,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.25,
+    "rank": 4
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 345,
+    "embedded": 345,
+    "cached": 0
+   },
+   "code": {
+    "total": 345,
+    "embedded": 345,
+    "cached": 0
+   }
+  },
+  "seconds": 13.9
+ },
+ {
+  "instance_id": "pallets__flask-4992",
+  "repo": "pallets/flask",
+  "gold": "src/flask/config.py",
+  "entities": 338,
+  "files": 28,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 338,
+    "embedded": 158,
+    "cached": 180
+   },
+   "code": {
+    "total": 338,
+    "embedded": 176,
+    "cached": 162
+   }
+  },
+  "seconds": 8.8
+ },
+ {
+  "instance_id": "pallets__flask-5063",
+  "repo": "pallets/flask",
+  "gold": "src/flask/cli.py",
+  "entities": 339,
+  "files": 29,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.14285714285714285,
+    "rank": 7
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 339,
+    "embedded": 9,
+    "cached": 330
+   },
+   "code": {
+    "total": 339,
+    "embedded": 22,
+    "cached": 317
+   }
+  },
+  "seconds": 2.0
+ },
+ {
+  "instance_id": "psf__requests-1963",
+  "repo": "psf/requests",
+  "gold": "requests/sessions.py",
+  "entities": 674,
+  "files": 53,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.1111111111111111,
+    "rank": 9
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 674,
+    "embedded": 674,
+    "cached": 0
+   },
+   "code": {
+    "total": 674,
+    "embedded": 674,
+    "cached": 0
+   }
+  },
+  "seconds": 20.2
+ },
+ {
+  "instance_id": "psf__requests-2148",
+  "repo": "psf/requests",
+  "gold": "requests/models.py",
+  "entities": 724,
+  "files": 58,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.09090909090909091,
+    "rank": 11
+   },
+   "bm25_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.1,
+    "rank": 10
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.06666666666666667,
+    "rank": 15
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 724,
+    "embedded": 135,
+    "cached": 589
+   },
+   "code": {
+    "total": 724,
+    "embedded": 169,
+    "cached": 555
+   }
+  },
+  "seconds": 7.8
+ },
+ {
+  "instance_id": "psf__requests-2317",
+  "repo": "psf/requests",
+  "gold": "requests/sessions.py",
+  "entities": 744,
+  "files": 58,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.16666666666666666,
+    "rank": 6
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.07142857142857142,
+    "rank": 14
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.07692307692307693,
+    "rank": 13
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.09090909090909091,
+    "rank": 11
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.1111111111111111,
+    "rank": 9
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.08333333333333333,
+    "rank": 12
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.05263157894736842,
+    "rank": 19
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.07142857142857142,
+    "rank": 14
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 744,
+    "embedded": 54,
+    "cached": 690
+   },
+   "code": {
+    "total": 744,
+    "embedded": 64,
+    "cached": 680
+   }
+  },
+  "seconds": 5.0
+ },
+ {
+  "instance_id": "psf__requests-2674",
+  "repo": "psf/requests",
+  "gold": "requests/adapters.py",
+  "entities": 798,
+  "files": 58,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.25,
+    "rank": 4
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.09090909090909091,
+    "rank": 11
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 798,
+    "embedded": 161,
+    "cached": 637
+   },
+   "code": {
+    "total": 798,
+    "embedded": 189,
+    "cached": 609
+   }
+  },
+  "seconds": 8.3
+ },
+ {
+  "instance_id": "psf__requests-3362",
+  "repo": "psf/requests",
+  "gold": "requests/utils.py",
+  "entities": 676,
+  "files": 61,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.25,
+    "rank": 4
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 676,
+    "embedded": 136,
+    "cached": 540
+   },
+   "code": {
+    "total": 676,
+    "embedded": 177,
+    "cached": 499
+   }
+  },
+  "seconds": 8.0
+ },
+ {
+  "instance_id": "psf__requests-863",
+  "repo": "psf/requests",
+  "gold": "requests/models.py",
+  "entities": 655,
+  "files": 76,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.125,
+    "rank": 8
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.25,
+    "rank": 4
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.05555555555555555,
+    "rank": 18
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 655,
+    "embedded": 391,
+    "cached": 264
+   },
+   "code": {
+    "total": 655,
+    "embedded": 473,
+    "cached": 182
+   }
+  },
+  "seconds": 16.3
+ },
+ {
+  "instance_id": "pydata__xarray-3364",
+  "repo": "pydata/xarray",
+  "gold": "xarray/core/concat.py",
+  "entities": 1759,
+  "files": 80,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.16666666666666666,
+    "rank": 6
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 1759,
+    "embedded": 1759,
+    "cached": 0
+   },
+   "code": {
+    "total": 1759,
+    "embedded": 1759,
+    "cached": 0
+   }
+  },
+  "seconds": 58.9
+ },
+ {
+  "instance_id": "pydata__xarray-4094",
+  "repo": "pydata/xarray",
+  "gold": "xarray/core/dataarray.py",
+  "entities": 1853,
+  "files": 84,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 1853,
+    "embedded": 480,
+    "cached": 1373
+   },
+   "code": {
+    "total": 1853,
+    "embedded": 579,
+    "cached": 1274
+   }
+  },
+  "seconds": 25.6
+ },
+ {
+  "instance_id": "pydata__xarray-4248",
+  "repo": "pydata/xarray",
+  "gold": "xarray/core/formatting.py",
+  "entities": 1868,
+  "files": 85,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.08333333333333333,
+    "rank": 12
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.041666666666666664,
+    "rank": 24
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.043478260869565216,
+    "rank": 23
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.06666666666666667,
+    "rank": 15
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.0625,
+    "rank": 16
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.058823529411764705,
+    "rank": 17
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 1868,
+    "embedded": 45,
+    "cached": 1823
+   },
+   "code": {
+    "total": 1868,
+    "embedded": 57,
+    "cached": 1811
+   }
+  },
+  "seconds": 6.4
+ },
+ {
+  "instance_id": "pydata__xarray-4493",
+  "repo": "pydata/xarray",
+  "gold": "xarray/core/variable.py",
+  "entities": 1943,
+  "files": 90,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.25,
+    "rank": 4
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.25,
+    "rank": 4
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.045454545454545456,
+    "rank": 22
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.125,
+    "rank": 8
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 1943,
+    "embedded": 497,
+    "cached": 1446
+   },
+   "code": {
+    "total": 1943,
+    "embedded": 658,
+    "cached": 1285
+   }
+  },
+  "seconds": 31.0
+ },
+ {
+  "instance_id": "pydata__xarray-5131",
+  "repo": "pydata/xarray",
+  "gold": "xarray/core/groupby.py",
+  "entities": 1996,
+  "files": 90,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.1111111111111111,
+    "rank": 9
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.07692307692307693,
+    "rank": 13
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.125,
+    "rank": 8
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 1996,
+    "embedded": 356,
+    "cached": 1640
+   },
+   "code": {
+    "total": 1996,
+    "embedded": 404,
+    "cached": 1592
+   }
+  },
+  "seconds": 20.9
+ },
+ {
+  "instance_id": "pylint-dev__pylint-5859",
+  "repo": "pylint-dev/pylint",
+  "gold": "pylint/checkers/misc.py",
+  "entities": 1540,
+  "files": 135,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.05,
+    "rank": 20
+   },
+   "bm25_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.1,
+    "rank": 10
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.011111111111111112,
+    "rank": 90
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 1540,
+    "embedded": 1540,
+    "cached": 0
+   },
+   "code": {
+    "total": 1540,
+    "embedded": 1540,
+    "cached": 0
+   }
+  },
+  "seconds": 49.9
+ },
+ {
+  "instance_id": "pylint-dev__pylint-6506",
+  "repo": "pylint-dev/pylint",
+  "gold": "pylint/config/config_initialization.py",
+  "entities": 1920,
+  "files": 288,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.07142857142857142,
+    "rank": 14
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.07692307692307693,
+    "rank": 13
+   },
+   "bm25_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.047619047619047616,
+    "rank": 21
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.14285714285714285,
+    "rank": 7
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.018518518518518517,
+    "rank": 54
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.125,
+    "rank": 8
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 1920,
+    "embedded": 1117,
+    "cached": 803
+   },
+   "code": {
+    "total": 1920,
+    "embedded": 1242,
+    "cached": 678
+   }
+  },
+  "seconds": 40.5
+ },
+ {
+  "instance_id": "pylint-dev__pylint-7080",
+  "repo": "pylint-dev/pylint",
+  "gold": "pylint/lint/expand_modules.py",
+  "entities": 2256,
+  "files": 435,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.013513513513513514,
+    "rank": 74
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.0,
+    "rank": null
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.0,
+    "rank": null
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.16666666666666666,
+    "rank": 6
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.0625,
+    "rank": 16
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.00909090909090909,
+    "rank": 110
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.043478260869565216,
+    "rank": 23
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 2256,
+    "embedded": 728,
+    "cached": 1528
+   },
+   "code": {
+    "total": 2256,
+    "embedded": 806,
+    "cached": 1450
+   }
+  },
+  "seconds": 27.9
+ },
+ {
+  "instance_id": "pylint-dev__pylint-7114",
+  "repo": "pylint-dev/pylint",
+  "gold": "pylint/lint/expand_modules.py",
+  "entities": 2279,
+  "files": 446,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.015625,
+    "rank": 64
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.019230769230769232,
+    "rank": 52
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.03333333333333333,
+    "rank": 30
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.14285714285714285,
+    "rank": 7
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.03571428571428571,
+    "rank": 28
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.07692307692307693,
+    "rank": 13
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 2279,
+    "embedded": 158,
+    "cached": 2121
+   },
+   "code": {
+    "total": 2279,
+    "embedded": 194,
+    "cached": 2085
+   }
+  },
+  "seconds": 10.9
+ },
+ {
+  "instance_id": "pylint-dev__pylint-7228",
+  "repo": "pylint-dev/pylint",
+  "gold": "pylint/config/argument.py",
+  "entities": 2278,
+  "files": 446,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.022727272727272728,
+    "rank": 44
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.011904761904761904,
+    "rank": 84
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.04,
+    "rank": 25
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.011627906976744186,
+    "rank": 86
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.043478260869565216,
+    "rank": 23
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.023809523809523808,
+    "rank": 42
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.022727272727272728,
+    "rank": 44
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.023809523809523808,
+    "rank": 42
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 2278,
+    "embedded": 1,
+    "cached": 2277
+   },
+   "code": {
+    "total": 2278,
+    "embedded": 1,
+    "cached": 2277
+   }
+  },
+  "seconds": 4.7
+ },
+ {
+  "instance_id": "pylint-dev__pylint-7993",
+  "repo": "pylint-dev/pylint",
+  "gold": "pylint/reporters/text.py",
+  "entities": 2297,
+  "files": 446,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.1111111111111111,
+    "rank": 9
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.012987012987012988,
+    "rank": 77
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.125,
+    "rank": 8
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.03225806451612903,
+    "rank": 31
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 2297,
+    "embedded": 163,
+    "cached": 2134
+   },
+   "code": {
+    "total": 2297,
+    "embedded": 187,
+    "cached": 2110
+   }
+  },
+  "seconds": 11.8
+ },
+ {
+  "instance_id": "pytest-dev__pytest-11143",
+  "repo": "pytest-dev/pytest",
+  "gold": "src/_pytest/assertion/rewrite.py",
+  "entities": 4712,
+  "files": 218,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.07142857142857142,
+    "rank": 14
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.25,
+    "rank": 4
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.07692307692307693,
+    "rank": 13
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4712,
+    "embedded": 4712,
+    "cached": 0
+   },
+   "code": {
+    "total": 4712,
+    "embedded": 4712,
+    "cached": 0
+   }
+  },
+  "seconds": 154.6
+ },
+ {
+  "instance_id": "pytest-dev__pytest-11148",
+  "repo": "pytest-dev/pytest",
+  "gold": "src/_pytest/pathlib.py",
+  "entities": 4710,
+  "files": 218,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.09090909090909091,
+    "rank": 11
+   },
+   "bm25_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.16666666666666666,
+    "rank": 6
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.25,
+    "rank": 4
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.1111111111111111,
+    "rank": 9
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.02857142857142857,
+    "rank": 35
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4710,
+    "embedded": 5,
+    "cached": 4705
+   },
+   "code": {
+    "total": 4710,
+    "embedded": 7,
+    "cached": 4703
+   }
+  },
+  "seconds": 8.2
+ },
+ {
+  "instance_id": "pytest-dev__pytest-5103",
+  "repo": "pytest-dev/pytest",
+  "gold": "src/_pytest/assertion/rewrite.py",
+  "entities": 3534,
+  "files": 170,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "bm25_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.047619047619047616,
+    "rank": 21
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 3534,
+    "embedded": 3267,
+    "cached": 267
+   },
+   "code": {
+    "total": 3534,
+    "embedded": 3322,
+    "cached": 212
+   }
+  },
+  "seconds": 104.0
+ },
+ {
+  "instance_id": "pytest-dev__pytest-5221",
+  "repo": "pytest-dev/pytest",
+  "gold": "src/_pytest/python.py",
+  "entities": 3500,
+  "files": 170,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.25,
+    "rank": 4
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.16666666666666666,
+    "rank": 6
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.041666666666666664,
+    "rank": 24
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 3500,
+    "embedded": 31,
+    "cached": 3469
+   },
+   "code": {
+    "total": 3500,
+    "embedded": 64,
+    "cached": 3436
+   }
+  },
+  "seconds": 7.7
+ },
+ {
+  "instance_id": "pytest-dev__pytest-5227",
+  "repo": "pytest-dev/pytest",
+  "gold": "src/_pytest/logging.py",
+  "entities": 3500,
+  "files": 170,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.125,
+    "rank": 8
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.07142857142857142,
+    "rank": 14
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.03125,
+    "rank": 32
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 3500,
+    "embedded": 0,
+    "cached": 3500
+   },
+   "code": {
+    "total": 3500,
+    "embedded": 0,
+    "cached": 3500
+   }
+  },
+  "seconds": 3.9
+ },
+ {
+  "instance_id": "pytest-dev__pytest-5413",
+  "repo": "pytest-dev/pytest",
+  "gold": "src/_pytest/_code/code.py",
+  "entities": 3551,
+  "files": 169,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.14285714285714285,
+    "rank": 7
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.14285714285714285,
+    "rank": 7
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.125,
+    "rank": 8
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.043478260869565216,
+    "rank": 23
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 3551,
+    "embedded": 433,
+    "cached": 3118
+   },
+   "code": {
+    "total": 3551,
+    "embedded": 700,
+    "cached": 2851
+   }
+  },
+  "seconds": 27.3
+ },
+ {
+  "instance_id": "pytest-dev__pytest-5495",
+  "repo": "pytest-dev/pytest",
+  "gold": "src/_pytest/assertion/util.py",
+  "entities": 3565,
+  "files": 172,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.25,
+    "rank": 4
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.1111111111111111,
+    "rank": 9
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.1111111111111111,
+    "rank": 9
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.14285714285714285,
+    "rank": 7
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.045454545454545456,
+    "rank": 22
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.14285714285714285,
+    "rank": 7
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 3565,
+    "embedded": 79,
+    "cached": 3486
+   },
+   "code": {
+    "total": 3565,
+    "embedded": 160,
+    "cached": 3405
+   }
+  },
+  "seconds": 11.0
+ },
+ {
+  "instance_id": "pytest-dev__pytest-5692",
+  "repo": "pytest-dev/pytest",
+  "gold": "src/_pytest/junitxml.py",
+  "entities": 3597,
+  "files": 173,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.14285714285714285,
+    "rank": 7
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 3597,
+    "embedded": 169,
+    "cached": 3428
+   },
+   "code": {
+    "total": 3597,
+    "embedded": 267,
+    "cached": 3330
+   }
+  },
+  "seconds": 14.2
+ },
+ {
+  "instance_id": "pytest-dev__pytest-6116",
+  "repo": "pytest-dev/pytest",
+  "gold": "src/_pytest/main.py",
+  "entities": 3655,
+  "files": 177,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.0625,
+    "rank": 16
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.017241379310344827,
+    "rank": 58
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.018518518518518517,
+    "rank": 54
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.09090909090909091,
+    "rank": 11
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 3655,
+    "embedded": 462,
+    "cached": 3193
+   },
+   "code": {
+    "total": 3655,
+    "embedded": 664,
+    "cached": 2991
+   }
+  },
+  "seconds": 27.4
+ },
+ {
+  "instance_id": "pytest-dev__pytest-7168",
+  "repo": "pytest-dev/pytest",
+  "gold": "src/_pytest/_io/saferepr.py",
+  "entities": 3745,
+  "files": 181,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.03333333333333333,
+    "rank": 30
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.05,
+    "rank": 20
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.02040816326530612,
+    "rank": 49
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.019230769230769232,
+    "rank": 52
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.0,
+    "rank": null
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.014705882352941176,
+    "rank": 68
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.14285714285714285,
+    "rank": 7
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.014705882352941176,
+    "rank": 68
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 3745,
+    "embedded": 877,
+    "cached": 2868
+   },
+   "code": {
+    "total": 3745,
+    "embedded": 1182,
+    "cached": 2563
+   }
+  },
+  "seconds": 44.4
+ },
+ {
+  "instance_id": "pytest-dev__pytest-7220",
+  "repo": "pytest-dev/pytest",
+  "gold": "src/_pytest/nodes.py",
+  "entities": 3836,
+  "files": 182,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.043478260869565216,
+    "rank": 23
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.04,
+    "rank": 25
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.0,
+    "rank": null
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.06666666666666667,
+    "rank": 15
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.0,
+    "rank": null
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.038461538461538464,
+    "rank": 26
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.02564102564102564,
+    "rank": 39
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.038461538461538464,
+    "rank": 26
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 3836,
+    "embedded": 187,
+    "cached": 3649
+   },
+   "code": {
+    "total": 3836,
+    "embedded": 270,
+    "cached": 3566
+   }
+  },
+  "seconds": 15.2
+ },
+ {
+  "instance_id": "pytest-dev__pytest-7373",
+  "repo": "pytest-dev/pytest",
+  "gold": "src/_pytest/mark/evaluate.py",
+  "entities": 3937,
+  "files": 187,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.011363636363636364,
+    "rank": 88
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.0,
+    "rank": null
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.06666666666666667,
+    "rank": 15
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.020833333333333332,
+    "rank": 48
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.02702702702702703,
+    "rank": 37
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.017857142857142856,
+    "rank": 56
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.02040816326530612,
+    "rank": 49
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.0625,
+    "rank": 16
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 3937,
+    "embedded": 628,
+    "cached": 3309
+   },
+   "code": {
+    "total": 3937,
+    "embedded": 888,
+    "cached": 3049
+   }
+  },
+  "seconds": 35.6
+ },
+ {
+  "instance_id": "pytest-dev__pytest-7432",
+  "repo": "pytest-dev/pytest",
+  "gold": "src/_pytest/skipping.py",
+  "entities": 3933,
+  "files": 186,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.25,
+    "rank": 4
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.1111111111111111,
+    "rank": 9
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 3933,
+    "embedded": 137,
+    "cached": 3796
+   },
+   "code": {
+    "total": 3933,
+    "embedded": 195,
+    "cached": 3738
+   }
+  },
+  "seconds": 13.3
+ },
+ {
+  "instance_id": "pytest-dev__pytest-7490",
+  "repo": "pytest-dev/pytest",
+  "gold": "src/_pytest/skipping.py",
+  "entities": 3916,
+  "files": 186,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.16666666666666666,
+    "rank": 6
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   },
+   "bm25_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.027777777777777776,
+    "rank": 36
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 3916,
+    "embedded": 106,
+    "cached": 3810
+   },
+   "code": {
+    "total": 3916,
+    "embedded": 238,
+    "cached": 3678
+   }
+  },
+  "seconds": 14.4
+ },
+ {
+  "instance_id": "pytest-dev__pytest-8365",
+  "repo": "pytest-dev/pytest",
+  "gold": "src/_pytest/tmpdir.py",
+  "entities": 4137,
+  "files": 204,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "bm25_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.16666666666666666,
+    "rank": 6
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4137,
+    "embedded": 592,
+    "cached": 3545
+   },
+   "code": {
+    "total": 4137,
+    "embedded": 1097,
+    "cached": 3040
+   }
+  },
+  "seconds": 42.9
+ },
+ {
+  "instance_id": "pytest-dev__pytest-8906",
+  "repo": "pytest-dev/pytest",
+  "gold": "src/_pytest/python.py",
+  "entities": 4179,
+  "files": 204,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.05555555555555555,
+    "rank": 18
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.02,
+    "rank": 50
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.16666666666666666,
+    "rank": 6
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.02702702702702703,
+    "rank": 37
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.14285714285714285,
+    "rank": 7
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.03333333333333333,
+    "rank": 30
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4179,
+    "embedded": 148,
+    "cached": 4031
+   },
+   "code": {
+    "total": 4179,
+    "embedded": 279,
+    "cached": 3900
+   }
+  },
+  "seconds": 16.0
+ },
+ {
+  "instance_id": "pytest-dev__pytest-9359",
+  "repo": "pytest-dev/pytest",
+  "gold": "src/_pytest/_code/source.py",
+  "entities": 4265,
+  "files": 213,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.012195121951219513,
+    "rank": 82
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.0,
+    "rank": null
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.0,
+    "rank": null
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.014084507042253521,
+    "rank": 71
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.0,
+    "rank": null
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.012987012987012988,
+    "rank": 77
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.011904761904761904,
+    "rank": 84
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.01282051282051282,
+    "rank": 78
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4265,
+    "embedded": 101,
+    "cached": 4164
+   },
+   "code": {
+    "total": 4265,
+    "embedded": 226,
+    "cached": 4039
+   }
+  },
+  "seconds": 14.1
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-10325",
+  "repo": "sphinx-doc/sphinx",
+  "gold": "sphinx/ext/autodoc/__init__.py",
+  "entities": 4755,
+  "files": 178,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.1111111111111111,
+    "rank": 9
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.25,
+    "rank": 4
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.058823529411764705,
+    "rank": 17
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4755,
+    "embedded": 4755,
+    "cached": 0
+   },
+   "code": {
+    "total": 4755,
+    "embedded": 4755,
+    "cached": 0
+   }
+  },
+  "seconds": 134.0
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-10451",
+  "repo": "sphinx-doc/sphinx",
+  "gold": "sphinx/ext/autodoc/typehints.py",
+  "entities": 4746,
+  "files": 177,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.011235955056179775,
+    "rank": 89
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.0,
+    "rank": null
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.024390243902439025,
+    "rank": 41
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.0,
+    "rank": null
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.08333333333333333,
+    "rank": 12
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.02702702702702703,
+    "rank": 37
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.05555555555555555,
+    "rank": 18
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.02702702702702703,
+    "rank": 37
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4746,
+    "embedded": 157,
+    "cached": 4589
+   },
+   "code": {
+    "total": 4746,
+    "embedded": 255,
+    "cached": 4491
+   }
+  },
+  "seconds": 15.6
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-11445",
+  "repo": "sphinx-doc/sphinx",
+  "gold": "sphinx/util/rst.py",
+  "entities": 4553,
+  "files": 171,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.03333333333333333,
+    "rank": 30
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.1111111111111111,
+    "rank": 9
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.07692307692307693,
+    "rank": 13
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.03225806451612903,
+    "rank": 31
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.019230769230769232,
+    "rank": 52
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4553,
+    "embedded": 1688,
+    "cached": 2865
+   },
+   "code": {
+    "total": 4553,
+    "embedded": 2318,
+    "cached": 2235
+   }
+  },
+  "seconds": 77.5
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-7686",
+  "repo": "sphinx-doc/sphinx",
+  "gold": "sphinx/ext/autosummary/generate.py",
+  "entities": 4511,
+  "files": 184,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.16666666666666666,
+    "rank": 6
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.16666666666666666,
+    "rank": 6
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4511,
+    "embedded": 1121,
+    "cached": 3390
+   },
+   "code": {
+    "total": 4511,
+    "embedded": 1801,
+    "cached": 2710
+   }
+  },
+  "seconds": 60.4
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-7738",
+  "repo": "sphinx-doc/sphinx",
+  "gold": "sphinx/ext/napoleon/docstring.py",
+  "entities": 4518,
+  "files": 184,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.05,
+    "rank": 20
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.14285714285714285,
+    "rank": 7
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.06666666666666667,
+    "rank": 15
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.038461538461538464,
+    "rank": 26
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.1,
+    "rank": 10
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.017543859649122806,
+    "rank": 57
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4518,
+    "embedded": 9,
+    "cached": 4509
+   },
+   "code": {
+    "total": 4518,
+    "embedded": 21,
+    "cached": 4497
+   }
+  },
+  "seconds": 8.5
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-7975",
+  "repo": "sphinx-doc/sphinx",
+  "gold": "sphinx/environment/adapters/indexentries.py",
+  "entities": 4566,
+  "files": 184,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.14285714285714285,
+    "rank": 7
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.013157894736842105,
+    "rank": 76
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.1,
+    "rank": 10
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.02040816326530612,
+    "rank": 49
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.25,
+    "rank": 4
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.125,
+    "rank": 8
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.09090909090909091,
+    "rank": 11
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4566,
+    "embedded": 90,
+    "cached": 4476
+   },
+   "code": {
+    "total": 4566,
+    "embedded": 179,
+    "cached": 4387
+   }
+  },
+  "seconds": 13.8
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-8273",
+  "repo": "sphinx-doc/sphinx",
+  "gold": "sphinx/builders/manpage.py",
+  "entities": 4592,
+  "files": 184,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.03571428571428571,
+    "rank": 28
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.01282051282051282,
+    "rank": 78
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.14285714285714285,
+    "rank": 7
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.25,
+    "rank": 4
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4592,
+    "embedded": 58,
+    "cached": 4534
+   },
+   "code": {
+    "total": 4592,
+    "embedded": 119,
+    "cached": 4473
+   }
+  },
+  "seconds": 11.9
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-8282",
+  "repo": "sphinx-doc/sphinx",
+  "gold": "sphinx/ext/autodoc/__init__.py",
+  "entities": 4601,
+  "files": 184,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.047619047619047616,
+    "rank": 21
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.07142857142857142,
+    "rank": 14
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4601,
+    "embedded": 35,
+    "cached": 4566
+   },
+   "code": {
+    "total": 4601,
+    "embedded": 55,
+    "cached": 4546
+   }
+  },
+  "seconds": 9.9
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-8435",
+  "repo": "sphinx-doc/sphinx",
+  "gold": "sphinx/ext/autodoc/__init__.py",
+  "entities": 4613,
+  "files": 184,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.05263157894736842,
+    "rank": 19
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.05263157894736842,
+    "rank": 19
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.08333333333333333,
+    "rank": 12
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4613,
+    "embedded": 33,
+    "cached": 4580
+   },
+   "code": {
+    "total": 4613,
+    "embedded": 72,
+    "cached": 4541
+   }
+  },
+  "seconds": 10.3
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-8474",
+  "repo": "sphinx-doc/sphinx",
+  "gold": "sphinx/domains/std.py",
+  "entities": 4624,
+  "files": 184,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.045454545454545456,
+    "rank": 22
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.06666666666666667,
+    "rank": 15
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.020833333333333332,
+    "rank": 48
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.16666666666666666,
+    "rank": 6
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.058823529411764705,
+    "rank": 17
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.04,
+    "rank": 25
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.05555555555555555,
+    "rank": 18
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4624,
+    "embedded": 33,
+    "cached": 4591
+   },
+   "code": {
+    "total": 4624,
+    "embedded": 46,
+    "cached": 4578
+   }
+  },
+  "seconds": 9.7
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-8506",
+  "repo": "sphinx-doc/sphinx",
+  "gold": "sphinx/domains/std.py",
+  "entities": 4636,
+  "files": 184,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.09090909090909091,
+    "rank": 11
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.016129032258064516,
+    "rank": 62
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.14285714285714285,
+    "rank": 7
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.16666666666666666,
+    "rank": 6
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.06666666666666667,
+    "rank": 15
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.03225806451612903,
+    "rank": 31
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.03225806451612903,
+    "rank": 31
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4636,
+    "embedded": 28,
+    "cached": 4608
+   },
+   "code": {
+    "total": 4636,
+    "embedded": 40,
+    "cached": 4596
+   }
+  },
+  "seconds": 10.1
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-8595",
+  "repo": "sphinx-doc/sphinx",
+  "gold": "sphinx/ext/autodoc/__init__.py",
+  "entities": 4667,
+  "files": 185,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4667,
+    "embedded": 40,
+    "cached": 4627
+   },
+   "code": {
+    "total": 4667,
+    "embedded": 63,
+    "cached": 4604
+   }
+  },
+  "seconds": 10.7
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-8627",
+  "repo": "sphinx-doc/sphinx",
+  "gold": "sphinx/util/typing.py",
+  "entities": 4667,
+  "files": 185,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.014492753623188406,
+    "rank": 69
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.034482758620689655,
+    "rank": 29
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.0,
+    "rank": null
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.041666666666666664,
+    "rank": 24
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.037037037037037035,
+    "rank": 27
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.05,
+    "rank": 20
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.02564102564102564,
+    "rank": 39
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.047619047619047616,
+    "rank": 21
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4667,
+    "embedded": 5,
+    "cached": 4662
+   },
+   "code": {
+    "total": 4667,
+    "embedded": 10,
+    "cached": 4657
+   }
+  },
+  "seconds": 8.5
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-8713",
+  "repo": "sphinx-doc/sphinx",
+  "gold": "sphinx/ext/napoleon/docstring.py",
+  "entities": 4594,
+  "files": 178,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "vec_desc": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "bm25_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "vec_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_code": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "hybrid_graph": {
+    "acc1": 1,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 1.0,
+    "rank": 1
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4594,
+    "embedded": 55,
+    "cached": 4539
+   },
+   "code": {
+    "total": 4594,
+    "embedded": 139,
+    "cached": 4455
+   }
+  },
+  "seconds": 13.0
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-8721",
+  "repo": "sphinx-doc/sphinx",
+  "gold": "sphinx/ext/viewcode.py",
+  "entities": 4682,
+  "files": 185,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.015873015873015872,
+    "rank": 63
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.25,
+    "rank": 4
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.25,
+    "rank": 4
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.041666666666666664,
+    "rank": 24
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.125,
+    "rank": 8
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4682,
+    "embedded": 23,
+    "cached": 4659
+   },
+   "code": {
+    "total": 4682,
+    "embedded": 37,
+    "cached": 4645
+   }
+  },
+  "seconds": 9.4
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-8801",
+  "repo": "sphinx-doc/sphinx",
+  "gold": "sphinx/ext/autodoc/importer.py",
+  "entities": 4692,
+  "files": 185,
+  "gold_indexed": true,
+  "results": {
+   "file_bm25": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.3333333333333333,
+    "rank": 3
+   },
+   "bm25_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.0,
+    "rank": null
+   },
+   "vec_desc": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.08333333333333333,
+    "rank": 12
+   },
+   "bm25_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.06666666666666667,
+    "rank": 15
+   },
+   "vec_code": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 1,
+    "mrr": 0.1111111111111111,
+    "rank": 9
+   },
+   "hybrid_code": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.2,
+    "rank": 5
+   },
+   "hybrid_rerank": {
+    "acc1": 0,
+    "acc5": 0,
+    "acc10": 0,
+    "mrr": 0.07142857142857142,
+    "rank": 14
+   },
+   "hybrid_graph": {
+    "acc1": 0,
+    "acc5": 1,
+    "acc10": 1,
+    "mrr": 0.5,
+    "rank": 2
+   }
+  },
+  "embed_cache": {
+   "desc": {
+    "total": 4692,
+    "embedded": 37,
+    "cached": 4655
+   },
+   "code": {
+    "total": 4692,
+    "embedded": 72,
+    "cached": 4620
+   }
+  },
+  "seconds": 10.2
+ }
+]

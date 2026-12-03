@@ -1,0 +1,58 @@
+[
+ {
+  "label": "synapse-v2-base-r1",
+  "repo": "C:\\Users\\Nithin\\synapse-eval\\repos\\sphinx",
+  "entities": 5254,
+  "edges": 4952,
+  "parse_s": 16.03,
+  "build_graph_s": 11.37,
+  "api_startup_s": 10.92,
+  "get_graph_s": 1.974,
+  "get_graph_condensed_s": 0.913,
+  "blast_first_s": 6.513,
+  "blast_median_s": 0.0129,
+  "blast_max_s": 0.0419
+ },
+ {
+  "label": "synapse-v2-base-r2",
+  "repo": "C:\\Users\\Nithin\\synapse-eval\\repos\\sphinx",
+  "entities": 5254,
+  "edges": 4952,
+  "parse_s": 1.36,
+  "build_graph_s": 5.65,
+  "api_startup_s": 7.6,
+  "get_graph_s": 1.704,
+  "get_graph_condensed_s": 0.742,
+  "blast_first_s": 3.086,
+  "blast_median_s": 0.0044,
+  "blast_max_s": 0.0073
+ },
+ {
+  "label": "synapse-v2-base-r1",
+  "repo": "C:\\Users\\Nithin\\synapse-eval\\repos\\astropy",
+  "entities": 7046,
+  "edges": 7427,
+  "parse_s": 24.45,
+  "build_graph_s": 19.16,
+  "api_startup_s": 16.56,
+  "get_graph_s": 2.738,
+  "get_graph_condensed_s": 1.065,
+  "blast_first_s": 5.466,
+  "blast_median_s": 0.0065,
+  "blast_max_s": 0.0099
+ },
+ {
+  "label": "synapse-v2-base-r2",
+  "repo": "C:\\Users\\Nithin\\synapse-eval\\repos\\astropy",
+  "entities": 7046,
+  "edges": 7427,
+  "parse_s": 2.53,
+  "build_graph_s": 17.6,
+  "api_startup_s": 15.75,
+  "get_graph_s": 2.682,
+  "get_graph_condensed_s": 0.99,
+  "blast_first_s": 4.459,
+  "blast_median_s": 0.007,
+  "blast_max_s": 0.0098
+ }
+]

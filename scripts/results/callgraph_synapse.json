@@ -1,0 +1,491 @@
+{
+  "repo": "C:\\Users\\Nithin\\synapse-v2\\backend",
+  "entities": 545,
+  "oracle": {
+    "call_sites_in_functions": 3344,
+    "oracle_in_repo": 637,
+    "oracle_external_or_other": 2209,
+    "edges": 523
+  },
+  "resolvers": {
+    "scoped": {
+      "precision": 0.9249,
+      "recall": 0.9178,
+      "f1": 0.9213,
+      "tp": 480,
+      "predicted": 519,
+      "oracle": 523,
+      "resolution_stats": {
+        "resolver": "scoped",
+        "resolved": 647,
+        "ambiguous_dropped": 168,
+        "unresolved": 2519
+      },
+      "false_positive_samples": [
+        [
+          "backend\\graph\\code_graph.py:CodeGraph._calculate_enhanced_risk_factors",
+          "backend\\git\\git_risk_analyzer.py:GitRiskAnalyzer.get_change_frequency_risk"
+        ],
+        [
+          "backend\\graph\\code_graph.py:CodeGraph._collect_upstream",
+          "backend\\graph\\relationships.py:RelationshipGraph.add"
+        ],
+        [
+          "backend\\ai\\retrieval_orchestrator.py:EntityResolver.expand_for_intent",
+          "backend\\graph\\relationships.py:RelationshipGraph.add"
+        ],
+        [
+          "backend\\git\\blame\\analyzer.py:SmartBlameAnalyzer.get_blame_for_lines",
+          "backend\\git\\blame\\providers\\local_git.py:LocalGitProvider.get_blame_for_file"
+        ],
+        [
+          "backend\\graph\\python_resolver.py:PythonCallResolver.find_method",
+          "backend\\graph\\relationships.py:RelationshipGraph.add"
+        ],
+        [
+          "backend\\graph\\python_resolver.py:PythonCallResolver._local_types",
+          "backend\\graph\\relationships.py:RelationshipGraph.add"
+        ],
+        [
+          "backend\\graph\\code_graph.py:CodeGraph._categorize_affected",
+          "backend\\graph\\relationships.py:RelationshipGraph.add"
+        ],
+        [
+          "backend\\git\\blame\\scoring\\calculator.py:ExpertiseScoreCalculator._calculate_confidence",
+          "backend\\graph\\relationships.py:RelationshipGraph.add"
+        ],
+        [
+          "backend\\graph\\python_resolver.py:PythonCallResolver._index_defs",
+          "backend\\graph\\relationships.py:RelationshipGraph.add"
+        ],
+        [
+          "backend\\git\\blame\\analyzer.py:SmartBlameAnalyzer.generate_heatmap",
+          "backend\\git\\blame\\providers\\local_git.py:LocalGitProvider.get_all_files"
+        ],
+        [
+          "backend\\git\\blame\\analyzer.py:SmartBlameAnalyzer.analyze_file",
+          "backend\\git\\blame\\providers\\local_git.py:LocalGitProvider.get_commits_for_file"
+        ],
+        [
+          "backend\\git\\blame\\analyzer.py:SmartBlameAnalyzer.identify_expert",
+          "backend\\git\\blame\\stores\\memory.py:InMemoryStore.get_experts_for_file"
+        ],
+        [
+          "backend\\ai\\retrieval_orchestrator.py:RetrievalOrchestrator.index_nodes",
+          "backend\\ai\\base_store.py:BaseVectorStore.build_unique_id"
+        ],
+        [
+          "backend\\parsing\\complexity.py:ScopeTracker.declare_nonlocal",
+          "backend\\graph\\relationships.py:RelationshipGraph.add"
+        ],
+        [
+          "backend\\ai\\retrieval_orchestrator.py:RetrievalOrchestrator.index_nodes",
+          "backend\\ai\\base_store.py:BaseVectorStore.build_document"
+        ],
+        [
+          "backend\\api\\main.py:get_git_risk",
+          "backend\\git\\git_risk_analyzer.py:GitRiskAnalyzer.get_file_summary"
+        ],
+        [
+          "backend\\parsing\\complexity.py:get_accessed_globals",
+          "backend\\graph\\relationships.py:RelationshipGraph.add"
+        ],
+        [
+          "backend\\ai\\retrieval_orchestrator.py:EntityResolver.resolve",
+          "backend\\graph\\relationships.py:RelationshipGraph.add"
+        ],
+        [
+          "backend\\graph\\relationships.py:RelationshipGraph.get_inheritance_chain",
+          "backend\\graph\\relationships.py:RelationshipGraph.add"
+        ],
+        [
+          "backend\\api\\main.py:get_condensed_graph",
+          "backend\\graph\\relationships.py:RelationshipGraph.add"
+        ],
+        [
+          "backend\\git\\blame\\analyzer.py:SmartBlameAnalyzer.get_expertise_ranking",
+          "backend\\git\\blame\\stores\\memory.py:InMemoryStore.get_experts_for_file"
+        ],
+        [
+          "backend\\governance\\drift.py:DriftDetector._calculate_dependency_depth",
+          "backend\\graph\\relationships.py:RelationshipGraph.add"
+        ],
+        [
+          "backend\\graph\\code_graph.py:CodeGraph._calculate_enhanced_risk_factors",
+          "backend\\git\\git_risk_analyzer.py:GitRiskAnalyzer.get_bus_factor_risk"
+        ],
+        [
+          "backend\\git\\git_risk_analyzer.py:GitRiskAnalyzer.analyze",
+          "backend\\graph\\relationships.py:RelationshipGraph.add"
+        ],
+        [
+          "backend\\graph\\code_graph.py:build_dependency_graph",
+          "backend\\graph\\code_graph.py:_CallIndex.resolve"
+        ]
+      ],
+      "missed_samples": [
+        [
+          "backend\\api\\main.py:get_developer_areas",
+          "backend\\git\\smart_git.py:get_developer_expertise"
+        ],
+        [
+          "backend\\governance\\drift.py:DriftDetector.save_baseline",
+          "backend\\governance\\models.py:DriftMetrics.to_dict"
+        ],
+        [
+          "backend\\graph\\python_resolver.py:resolve_python_calls",
+          "backend\\graph\\python_resolver.py:PythonCallResolver.resolve_all"
+        ],
+        [
+          "backend\\parsing\\entities.py:ParsedFile.get_all_entities",
+          "backend\\parsing\\entities.py:ClassEntity.to_dict"
+        ],
+        [
+          "backend\\api\\main.py:get_gaps",
+          "backend\\git\\smart_git.py:get_knowledge_gaps"
+        ],
+        [
+          "backend\\governance\\models.py:DriftReport.to_dict",
+          "backend\\governance\\models.py:DriftMetrics.to_dict"
+        ],
+        [
+          "backend\\governance\\validator.py:RepositoryValidationResult.to_dict",
+          "backend\\governance\\validator.py:FileValidationResult.to_dict"
+        ],
+        [
+          "backend\\git\\smart_git.py:get_git_blame",
+          "backend\\git\\blame\\models.py:ExpertiseScore.to_dict"
+        ],
+        [
+          "backend\\git\\blame\\models.py:ExpertRecommendation.to_dict",
+          "backend\\git\\blame\\models.py:ExpertiseScore.to_dict"
+        ],
+        [
+          "backend\\parsing\\entities.py:ParsedFile.to_dict",
+          "backend\\parsing\\entities.py:ModuleEntity.to_dict"
+        ],
+        [
+          "backend\\graph\\code_graph.py:ImpactAssessment.to_dict",
+          "backend\\graph\\code_graph.py:RiskFactors.to_dict"
+        ],
+        [
+          "backend\\git\\blame\\models.py:ModuleExpertise.to_dict",
+          "backend\\git\\blame\\models.py:ExpertiseScore.to_dict"
+        ],
+        [
+          "backend\\ai\\rag.py:RAGPipeline.ask",
+          "backend\\ai\\retrieval_orchestrator.py:RetrievalOrchestrator.search"
+        ],
+        [
+          "backend\\governance\\rules.py:RuleEngine.validate_import",
+          "backend\\governance\\models.py:BoundaryRule.matches"
+        ],
+        [
+          "backend\\git\\smart_git.py:get_developer_expertise",
+          "backend\\git\\blame\\models.py:ExpertiseScore.to_dict"
+        ],
+        [
+          "backend\\ai\\rag.py:RAGPipeline.ask",
+          "backend\\ai\\retrieval_orchestrator.py:EntityResolver.resolve"
+        ],
+        [
+          "backend\\ai\\retrieval_orchestrator.py:RetrievalOrchestrator._lexical_candidates",
+          "backend\\ai\\retrieval_orchestrator.py:LocalLexicalIndex.search"
+        ],
+        [
+          "backend\\governance\\models.py:ValidationResult.to_dict",
+          "backend\\governance\\models.py:Violation.to_dict"
+        ],
+        [
+          "backend\\git\\blame\\models.py:ExpertRecommendation.to_dict",
+          "backend\\git\\blame\\models.py:DeveloperProfile.to_dict"
+        ],
+        [
+          "backend\\parsing\\entities.py:ParsedFile.to_dict",
+          "backend\\parsing\\entities.py:ClassEntity.to_dict"
+        ],
+        [
+          "backend\\parsing\\entities.py:ParsedFile.to_dict",
+          "backend\\parsing\\entities.py:VariableEntity.to_dict"
+        ],
+        [
+          "backend\\parsing\\entities.py:ParsedFile.to_dict",
+          "backend\\parsing\\entities.py:ImportEntity.to_dict"
+        ],
+        [
+          "backend\\parsing\\entities.py:ParsedFile.get_all_entities",
+          "backend\\parsing\\entities.py:FunctionEntity.to_dict"
+        ],
+        [
+          "backend\\git\\smart_git.py:get_git_blame",
+          "backend\\git\\blame\\models.py:DeveloperProfile.to_dict"
+        ],
+        [
+          "backend\\git\\blame\\models.py:ExpertiseScore.to_dict",
+          "backend\\git\\blame\\models.py:DeveloperProfile.to_dict"
+        ]
+      ]
+    },
+    "typed": {
+      "precision": 0.994,
+      "recall": 0.9465,
+      "f1": 0.9696,
+      "tp": 495,
+      "predicted": 498,
+      "oracle": 523,
+      "resolution_stats": {
+        "resolver": "typed",
+        "resolved": 498,
+        "ambiguous_dropped": 0,
+        "unresolved": 0,
+        "python": {
+          "call_sites": 3345,
+          "unresolved": 2675,
+          "typed": 592,
+          "fallback_unique_name": 16,
+          "known_type_external_method": 62
+        }
+      },
+      "false_positive_samples": [
+        [
+          "backend\\graph\\code_graph.py:CodeGraph._calculate_enhanced_risk_factors",
+          "backend\\git\\git_risk_analyzer.py:GitRiskAnalyzer.get_bus_factor_risk"
+        ],
+        [
+          "backend\\api\\main.py:get_git_risk",
+          "backend\\git\\git_risk_analyzer.py:GitRiskAnalyzer.get_file_summary"
+        ],
+        [
+          "backend\\graph\\code_graph.py:CodeGraph._calculate_enhanced_risk_factors",
+          "backend\\git\\git_risk_analyzer.py:GitRiskAnalyzer.get_change_frequency_risk"
+        ]
+      ],
+      "missed_samples": [
+        [
+          "backend\\governance\\rules.py:RuleEngine.classify_layer",
+          "backend\\governance\\models.py:Layer.matches"
+        ],
+        [
+          "backend\\api\\main.py:get_drift",
+          "backend\\governance\\models.py:DriftReport.to_dict"
+        ],
+        [
+          "backend\\api\\main.py:reparse_and_reload",
+          "backend\\graph\\code_graph.py:CodeGraph.get_statistics"
+        ],
+        [
+          "backend\\git\\smart_git.py:get_git_blame",
+          "backend\\git\\blame\\models.py:DeveloperProfile.to_dict"
+        ],
+        [
+          "backend\\api\\main.py:validate_architecture",
+          "backend\\governance\\validator.py:ArchitectureValidator"
+        ],
+        [
+          "backend\\governance\\rules.py:RuleEngine.validate_import",
+          "backend\\governance\\models.py:BoundaryRule.matches"
+        ],
+        [
+          "backend\\api\\main.py:get_violations",
+          "backend\\governance\\models.py:Violation.to_dict"
+        ],
+        [
+          "backend\\git\\smart_git.py:get_expertise_heatmap",
+          "backend\\git\\blame\\models.py:ExpertiseHeatmap.to_dict"
+        ],
+        [
+          "backend\\git\\smart_git.py:get_bus_factor_analysis",
+          "backend\\git\\blame\\analyzer.py:SmartBlameAnalyzer.get_bus_factor_analysis"
+        ],
+        [
+          "backend\\ingestion\\lambda_handler.py:local_test",
+          "backend\\parsing\\parser.py:get_all_entities"
+        ],
+        [
+          "backend\\ingestion\\lambda_handler.py:_run_ingestion",
+          "backend\\parsing\\parser.py:get_all_entities"
+        ],
+        [
+          "backend\\git\\blame\\analyzer.py:create_analyzer",
+          "backend\\git\\blame\\stores\\memory.py:InMemoryStore"
+        ],
+        [
+          "backend\\git\\smart_git.py:get_developer_expertise",
+          "backend\\git\\blame\\analyzer.py:SmartBlameAnalyzer.get_developer_expertise"
+        ],
+        [
+          "backend\\api\\main.py:get_drift",
+          "backend\\governance\\drift.py:DriftDetector"
+        ],
+        [
+          "backend\\governance\\drift.py:DriftDetector.save_baseline",
+          "backend\\governance\\models.py:DriftMetrics.to_dict"
+        ],
+        [
+          "backend\\api\\main.py:validate_architecture",
+          "backend\\governance\\validator.py:RepositoryValidationResult.to_dict"
+        ],
+        [
+          "backend\\git\\smart_git.py:get_analyzer",
+          "backend\\git\\blame\\analyzer.py:create_analyzer"
+        ],
+        [
+          "backend\\git\\smart_git.py:get_git_blame",
+          "backend\\git\\blame\\models.py:ExpertiseScore.to_dict"
+        ],
+        [
+          "backend\\git\\blame\\models.py:ModuleExpertise.to_dict",
+          "backend\\git\\blame\\models.py:ExpertiseScore.to_dict"
+        ],
+        [
+          "backend\\api\\main.py:get_violations",
+          "backend\\governance\\validator.py:ArchitectureValidator"
+        ],
+        [
+          "backend\\api\\main.py:get_layers",
+          "backend\\governance\\validator.py:ArchitectureValidator"
+        ],
+        [
+          "backend\\ingestion\\lambda_handler.py:_run_ingestion",
+          "backend\\parsing\\parser.py:scan_repository"
+        ],
+        [
+          "backend\\git\\blame\\models.py:ExpertiseHeatmap.to_dict",
+          "backend\\git\\blame\\models.py:ModuleExpertise.to_dict"
+        ],
+        [
+          "backend\\git\\blame\\analyzer.py:create_analyzer",
+          "backend\\git\\blame\\providers\\local_git.py:LocalGitProvider"
+        ],
+        [
+          "backend\\git\\smart_git.py:get_knowledge_gaps",
+          "backend\\git\\blame\\analyzer.py:SmartBlameAnalyzer.get_knowledge_gaps"
+        ]
+      ]
+    },
+    "typed-strict": {
+      "precision": 1.0,
+      "recall": 0.9235,
+      "f1": 0.9602,
+      "tp": 483,
+      "predicted": 483,
+      "oracle": 523,
+      "resolution_stats": {
+        "resolver": "typed-strict",
+        "resolved": 483,
+        "ambiguous_dropped": 0,
+        "unresolved": 0,
+        "python": {
+          "call_sites": 3345,
+          "unresolved": 2691,
+          "typed": 592,
+          "known_type_external_method": 62
+        }
+      },
+      "false_positive_samples": [],
+      "missed_samples": [
+        [
+          "backend\\git\\smart_git.py:get_expertise_heatmap",
+          "backend\\git\\blame\\models.py:ExpertiseHeatmap.to_dict"
+        ],
+        [
+          "backend\\api\\main.py:get_drift",
+          "backend\\governance\\drift.py:DriftDetector.detect_drift"
+        ],
+        [
+          "backend\\git\\smart_git.py:get_bus_factor_analysis",
+          "backend\\git\\blame\\analyzer.py:SmartBlameAnalyzer.get_bus_factor_analysis"
+        ],
+        [
+          "backend\\git\\blame\\analyzer.py:create_analyzer",
+          "backend\\git\\blame\\stores\\memory.py:InMemoryStore"
+        ],
+        [
+          "backend\\api\\main.py:reparse_and_reload",
+          "backend\\graph\\code_graph.py:CodeGraph.get_statistics"
+        ],
+        [
+          "backend\\api\\main.py:validate_architecture",
+          "backend\\governance\\validator.py:RepositoryValidationResult.to_dict"
+        ],
+        [
+          "backend\\api\\main.py:get_violations",
+          "backend\\governance\\validator.py:ArchitectureValidator"
+        ],
+        [
+          "backend\\api\\main.py:get_violations",
+          "backend\\governance\\validator.py:ArchitectureValidator.validate_repository"
+        ],
+        [
+          "backend\\governance\\drift.py:DriftDetector.save_baseline",
+          "backend\\governance\\models.py:DriftMetrics.to_dict"
+        ],
+        [
+          "backend\\ai\\context_aggregator.py:ContextAggregator._gather_governance",
+          "backend\\governance\\validator.py:ArchitectureValidator.validate_repository"
+        ],
+        [
+          "backend\\git\\blame\\analyzer.py:create_analyzer",
+          "backend\\git\\blame\\providers\\local_git.py:LocalGitProvider"
+        ],
+        [
+          "backend\\git\\blame\\models.py:ExpertiseHeatmap.to_dict",
+          "backend\\git\\blame\\models.py:ModuleExpertise.to_dict"
+        ],
+        [
+          "backend\\api\\main.py:get_layers",
+          "backend\\governance\\rules.py:RuleEngine.get_rules_summary"
+        ],
+        [
+          "backend\\governance\\rules.py:RuleEngine.validate_import",
+          "backend\\governance\\models.py:BoundaryRule.matches"
+        ],
+        [
+          "backend\\ai\\rag.py:RAGPipeline._ask_with_full_context",
+          "backend\\ai\\retrieval_orchestrator.py:RetrievalCandidate.to_evidence"
+        ],
+        [
+          "backend\\git\\smart_git.py:get_developer_expertise",
+          "backend\\git\\blame\\analyzer.py:SmartBlameAnalyzer.get_developer_expertise"
+        ],
+        [
+          "backend\\ingestion\\lambda_handler.py:local_test",
+          "backend\\parsing\\parser.py:scan_repository"
+        ],
+        [
+          "backend\\api\\main.py:get_drift",
+          "backend\\governance\\drift.py:DriftDetector"
+        ],
+        [
+          "backend\\git\\blame\\models.py:ModuleExpertise.to_dict",
+          "backend\\git\\blame\\models.py:ExpertiseScore.to_dict"
+        ],
+        [
+          "backend\\git\\smart_git.py:get_git_blame",
+          "backend\\git\\blame\\models.py:DeveloperProfile.to_dict"
+        ],
+        [
+          "backend\\ingestion\\lambda_handler.py:_run_ingestion",
+          "backend\\parsing\\parser.py:scan_repository"
+        ],
+        [
+          "backend\\api\\main.py:validate_architecture",
+          "backend\\governance\\validator.py:ArchitectureValidator.validate_repository"
+        ],
+        [
+          "backend\\git\\smart_git.py:get_knowledge_gaps",
+          "backend\\git\\blame\\analyzer.py:SmartBlameAnalyzer.get_knowledge_gaps"
+        ],
+        [
+          "backend\\api\\main.py:validate_architecture",
+          "backend\\governance\\validator.py:ArchitectureValidator"
+        ],
+        [
+          "backend\\git\\smart_git.py:get_expertise_heatmap",
+          "backend\\git\\blame\\analyzer.py:SmartBlameAnalyzer.generate_heatmap"
+        ]
+      ]
+    }
+  },
+  "seconds": 150.8
+}
