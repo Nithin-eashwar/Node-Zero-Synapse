@@ -322,11 +322,19 @@ class EntityResolver:
     def __init__(self, raw_data: Optional[Sequence[Dict[str, Any]]] = None) -> None:
         self._by_uid: Dict[str, Dict[str, Any]] = {}
         self._by_name: Dict[str, List[Dict[str, Any]]] = {}
+        # The vector index keys entities as "file:name:start_line" while the graph keys them
+        # by the parser unique_id ("file:Class.name"). Without this join, graph expansion never
+        # finds the retrieved entities in the graph and silently adds nothing.
+        self._vec_to_graph: Dict[str, str] = {}
         for node in raw_data or []:
             uid = str(node.get("unique_id") or "")
             name = str(node.get("name") or "")
             if uid:
                 self._by_uid[uid] = node
+                rng = node.get("range")
+                start = rng[0] if isinstance(rng, (list, tuple)) and rng else (node.get("line") if isinstance(node.get("line"), int) else 0)
+                if node.get("file") and name:
+                    self._vec_to_graph[f"{node.get('file')}:{name}:{start}"] = uid
             if name:
                 self._by_name.setdefault(name, []).append(node)
 
@@ -344,7 +352,7 @@ class EntityResolver:
 
         scored: List[Tuple[str, float]] = []
         for cand in retrieval_candidates:
-            uid = cand.unique_id
+            uid = self._vec_to_graph.get(cand.unique_id, cand.unique_id)
             if not uid:
                 continue
             score = cand.rerank_score if prefer_rerank else cand.fused_score

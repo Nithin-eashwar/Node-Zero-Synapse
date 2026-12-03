@@ -1,0 +1,183 @@
+{
+ "y_bugfix": {
+  "positives": 403,
+  "functions": 3571,
+  "auc": {
+   "synapse_risk": {
+    "auc": 0.666,
+    "lo": 0.637,
+    "hi": 0.696,
+    "ap": 0.216
+   },
+   "churn": {
+    "auc": 0.571,
+    "lo": 0.541,
+    "hi": 0.601,
+    "ap": 0.139
+   },
+   "loc": {
+    "auc": 0.726,
+    "lo": 0.7,
+    "hi": 0.754,
+    "ap": 0.277
+   },
+   "complexity_risk": {
+    "auc": 0.662,
+    "lo": 0.633,
+    "hi": 0.692,
+    "ap": 0.211
+   },
+   "centrality_risk": {
+    "auc": 0.568,
+    "lo": 0.536,
+    "hi": 0.598,
+    "ap": 0.171
+   },
+   "test_coverage_risk": {
+    "auc": 0.46,
+    "lo": 0.431,
+    "hi": 0.491,
+    "ap": 0.102
+   },
+   "dependency_risk": {
+    "auc": 0.542,
+    "lo": 0.512,
+    "hi": 0.569,
+    "ap": 0.127
+   },
+   "change_frequency_risk": {
+    "auc": 0.584,
+    "lo": 0.557,
+    "hi": 0.613,
+    "ap": 0.137
+   },
+   "bus_factor_risk": {
+    "auc": 0.451,
+    "lo": 0.422,
+    "hi": 0.478,
+    "ap": 0.098
+   },
+   "log_past_func_changes": {
+    "auc": 0.577,
+    "lo": 0.546,
+    "hi": 0.607,
+    "ap": 0.18
+   },
+   "log_past_func_bugfix": {
+    "auc": 0.544,
+    "lo": 0.514,
+    "hi": 0.577,
+    "ap": 0.15
+   }
+  },
+  "paired_diff_auc": {
+   "synapse_minus_loc": [
+    -0.061,
+    -0.087,
+    -0.034
+   ],
+   "synapse_minus_churn": [
+    0.094,
+    0.058,
+    0.131
+   ]
+  }
+ },
+ "y_changed": {
+  "positives": 1161,
+  "functions": 3571,
+  "auc": {
+   "synapse_risk": {
+    "auc": 0.638,
+    "lo": 0.619,
+    "hi": 0.658,
+    "ap": 0.478
+   },
+   "churn": {
+    "auc": 0.592,
+    "lo": 0.572,
+    "hi": 0.612,
+    "ap": 0.395
+   },
+   "loc": {
+    "auc": 0.692,
+    "lo": 0.672,
+    "hi": 0.711,
+    "ap": 0.538
+   },
+   "complexity_risk": {
+    "auc": 0.654,
+    "lo": 0.635,
+    "hi": 0.673,
+    "ap": 0.48
+   },
+   "centrality_risk": {
+    "auc": 0.567,
+    "lo": 0.546,
+    "hi": 0.587,
+    "ap": 0.414
+   },
+   "test_coverage_risk": {
+    "auc": 0.454,
+    "lo": 0.434,
+    "hi": 0.475,
+    "ap": 0.304
+   },
+   "dependency_risk": {
+    "auc": 0.549,
+    "lo": 0.527,
+    "hi": 0.568,
+    "ap": 0.365
+   },
+   "change_frequency_risk": {
+    "auc": 0.604,
+    "lo": 0.585,
+    "hi": 0.624,
+    "ap": 0.395
+   },
+   "bus_factor_risk": {
+    "auc": 0.429,
+    "lo": 0.41,
+    "hi": 0.449,
+    "ap": 0.277
+   },
+   "log_past_func_changes": {
+    "auc": 0.574,
+    "lo": 0.554,
+    "hi": 0.594,
+    "ap": 0.434
+   },
+   "log_past_func_bugfix": {
+    "auc": 0.54,
+    "lo": 0.52,
+    "hi": 0.561,
+    "ap": 0.397
+   }
+  },
+  "paired_diff_auc": {
+   "synapse_minus_loc": [
+    -0.054,
+    -0.074,
+    -0.036
+   ],
+   "synapse_minus_churn": [
+    0.046,
+    0.02,
+    0.071
+   ]
+  }
+ },
+ "test_coverage_risk_distinct": [
+  0.0,
+  0.1,
+  0.4,
+  0.7,
+  1.0
+ ],
+ "refit_mean_auc": {
+  "synapse_risk": 0.678,
+  "refit_6": 0.62,
+  "refit_ext": 0.673,
+  "loc": 0.76
+ }
+}

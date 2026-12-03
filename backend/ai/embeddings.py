@@ -10,11 +10,25 @@ import os
 EMBEDDING_MODEL_DEFAULT = "all-mpnet-base-v2"
 
 
+def _pick_device() -> str:
+    """EMBEDDING_DEVICE=cpu|cuda|auto (default auto: GPU when available)."""
+    wanted = os.getenv("EMBEDDING_DEVICE", "auto").lower()
+    if wanted != "auto":
+        return wanted
+    try:
+        import torch
+        return "cuda" if torch.cuda.is_available() else "cpu"
+    except Exception:
+        return "cpu"
+
+
 class CodeEmbedder:
     def __init__(self, model_name=None):
         model_name = model_name or os.getenv("EMBEDDING_MODEL", EMBEDDING_MODEL_DEFAULT)
-        print(f"Loading embedding model: {model_name}...")
-        self.model = SentenceTransformer(model_name)
+        device = _pick_device()
+        print(f"Loading embedding model: {model_name} on {device}...")
+        self.model = SentenceTransformer(model_name, device=device)
+        self.device = device
         self._model_name = model_name
         self._dim = self.model.get_sentence_embedding_dimension()
         print(f"Embedding model loaded. (dim={self._dim})")
@@ -39,11 +53,56 @@ class CodeEmbedder:
         - Relationships (calls, inheritance)
         - Complexity (metrics)
         """
-        embeddings = []
-        for node in nodes:
-            text_rep = self._build_rich_representation(node)
-            embeddings.append(self.embed_text(text_rep))
-        return embeddings
+        texts = [self._build_rich_representation(node) for node in nodes]
+        if not texts:
+            return []
+        return self.embed_texts(texts)
+
+    # --- content-addressed cache: unchanged entities are never re-embedded --------------
+    def _cache_path(self):
+        root = os.getenv("SYNAPSE_EMBED_CACHE_DIR") or os.path.join(os.path.expanduser("~"), ".cache", "synapse", "embeddings")
+        safe = "".join(ch if ch.isalnum() or ch in "-_." else "_" for ch in self._model_name)
+        return os.path.join(root, f"{safe}.pkl")
+
+    def _load_cache(self):
+        if getattr(self, "_cache", None) is None:
+            self._cache = {}
+            if os.getenv("SYNAPSE_EMBED_CACHE", "1").lower() in ("0", "false", "no"):
+                return self._cache
+            try:
+                import pickle
+                with open(self._cache_path(), "rb") as fh:
+                    self._cache = pickle.load(fh)
+            except (OSError, EOFError, Exception):
+                self._cache = {}
+        return self._cache
+
+    def _save_cache(self):
+        if os.getenv("SYNAPSE_EMBED_CACHE", "1").lower() in ("0", "false", "no"):
+            return
+        import pickle
+        path = self._cache_path()
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        tmp = path + ".tmp"
+        with open(tmp, "wb") as fh:
+            pickle.dump(self._cache, fh, protocol=pickle.HIGHEST_PROTOCOL)
+        os.replace(tmp, path)
+
+    def embed_texts(self, texts: List[str]):
+        """Batched embedding with a cache keyed by sha1(text): re-indexing after a small change
+        only embeds the entities whose text changed (see docs/eval/performance.md)."""
+        import hashlib
+        cache = self._load_cache()
+        keys = [hashlib.sha1(t.encode("utf-8", "replace")).hexdigest() for t in texts]
+        missing = sorted({k: t for k, t in zip(keys, texts) if k not in cache}.items())
+        self.last_cache_stats = {"total": len(texts), "embedded": len(missing), "cached": len(texts) - len(missing)}
+        if missing:
+            batch_size = int(os.getenv("EMBEDDING_BATCH_SIZE", "64"))
+            vecs = self.model.encode([t for _k, t in missing], batch_size=batch_size, show_progress_bar=False)
+            for (k, _t), v in zip(missing, vecs):
+                cache[k] = v.astype("float32")
+            self._save_cache()
+        return [cache[k].tolist() for k in keys]
 
     def _build_rich_representation(self, node: Dict) -> str:
         """
@@ -55,10 +114,13 @@ class CodeEmbedder:
         node_type = node.get("type", "unknown")
         name = node.get("name", "unknown")
         
-        if node_type == "class":
-            return self._build_class_text(node)
-        else:
-            return self._build_function_text(node)
+        text = self._build_class_text(node) if node_type == "class" else self._build_function_text(node)
+        from backend.ai.code_text import code_enabled, code_snippet
+        if code_enabled():
+            code = code_snippet(node)
+            if code:
+                text = f"{text}\nCode:\n{code}"
+        return text
 
     def _build_function_text(self, node: Dict) -> str:
         """Build rich text for a function/method node."""

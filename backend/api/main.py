@@ -1,4 +1,4 @@
-from fastapi import FastAPI, HTTPException, Query, UploadFile, File
+from fastapi import FastAPI, HTTPException, Query, UploadFile, File, Response
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 import json
@@ -45,6 +45,11 @@ else:
 # --- CONFIGURATION ---
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 INPUT_FILE = os.path.join(BASE_DIR, "..", "..", "repo_graph.json")
+
+
+def _graph_file() -> str:
+    """Graph JSON to load. SYNAPSE_GRAPH_FILE overrides the default (used by tests and eval)."""
+    return os.environ.get("SYNAPSE_GRAPH_FILE") or INPUT_FILE
 REPO_PATH = os.environ.get("SYNAPSE_REPO_PATH") or os.path.join(BASE_DIR, "..", "..", "dummy_repo")
 
 
@@ -181,6 +186,15 @@ def _risk_level_from_degree(total_degree: int) -> str:
     return "LOW"
 
 
+def _entity_risk_level(node_id: str, total_degree: int) -> str:
+    """Bug-likelihood band (validated size percentile, see backend/graph/risk_model.py).
+    Falls back to the old degree heuristic only for nodes without size data (e.g. external symbols)."""
+    cg = graph_db.get("code_graph")
+    model = getattr(cg, "bug_model", None) if cg is not None else None
+    level = model.level_of(node_id) if model is not None else None
+    return level or _risk_level_from_degree(total_degree)
+
+
 def _highest_risk_level(levels: List[str]) -> str:
     if not levels:
         return "LOW"
@@ -313,7 +327,7 @@ async def load_data():
     """Load the graph into memory on startup (AI pipeline loaded lazily on first request)"""
     global startup_error, REPO_PATH
     try:
-        with open(INPUT_FILE, "r") as f:
+        with open(_graph_file(), "r") as f:
             data = json.load(f)
             graph_db["raw_data"] = data
             graph_db["code_graph"] = build_dependency_graph(data)
@@ -329,14 +343,36 @@ async def load_data():
         startup_error = str(e)
         print(f"Error loading graph: {e}")
     
-    # Initialize git risk analyzer (non-blocking, lightweight)
-    try:
-        from backend.git.git_risk_analyzer import get_git_risk_analyzer
-        graph_db["git_risk"] = get_git_risk_analyzer(REPO_PATH)
-        print(f"[Startup] Git risk analyzer ready")
-    except Exception as e:
-        print(f"[Startup] Git risk analysis unavailable: {e}")
-        graph_db["git_risk"] = None
+    # Git history analysis can take a minute on large repos, so it no longer blocks startup.
+    # It is built lazily on first use; by default a background thread warms it up.
+    _reset_git_risk()
+    if os.environ.get("SYNAPSE_GIT_RISK_WARMUP", "1").lower() not in ("0", "false", "no"):
+        threading.Thread(target=_get_git_risk, name="git-risk-warmup", daemon=True).start()
+
+_git_risk_lock = threading.Lock()
+
+
+def _reset_git_risk() -> None:
+    graph_db["git_risk"] = None
+    graph_db["git_risk_loaded"] = False
+
+
+def _get_git_risk():
+    """Return the GitRiskAnalyzer for REPO_PATH, building it once (thread-safe). None if unavailable."""
+    if graph_db.get("git_risk_loaded"):
+        return graph_db.get("git_risk")
+    with _git_risk_lock:
+        if not graph_db.get("git_risk_loaded"):
+            try:
+                from backend.git.git_risk_analyzer import get_git_risk_analyzer
+                graph_db["git_risk"] = get_git_risk_analyzer(REPO_PATH)
+                print("[GitRisk] analyzer ready")
+            except Exception as e:
+                print(f"[GitRisk] unavailable: {e}")
+                graph_db["git_risk"] = None
+            graph_db["git_risk_loaded"] = True
+    return graph_db.get("git_risk")
+
 
 # --- CORE ENDPOINTS ---
 
@@ -348,15 +384,49 @@ def health_check():
         "startup_error": startup_error
     }
 
+# Graph payloads only change when the graph is (re)loaded, so they are built once per graph object.
+_payload_cache: Dict[str, Any] = {}
+
+
+def _cached_payload(name: str, build):
+    cg = graph_db.get("code_graph")
+    version = getattr(cg, "version", None)
+    key = (name, version)
+    if version is None or _payload_cache.get("graph_version") != version:
+        _payload_cache.clear()
+        _payload_cache["graph_version"] = version
+    if version is None:
+        return Response(content=_json_bytes(build()), media_type="application/json")
+    if key not in _payload_cache:
+        # Cache the serialized bytes, not the dict: for a 5k-entity repo the payload is ~7 MB and
+        # FastAPI's per-request encoding of the dict cost ~2-3 s even when building it was cached.
+        _payload_cache[key] = _json_bytes(build())
+    return Response(content=_payload_cache[key], media_type="application/json")
+
+
+def _json_bytes(obj) -> bytes:
+    try:
+        import orjson
+        return orjson.dumps(obj, option=orjson.OPT_NON_STR_KEYS | orjson.OPT_SERIALIZE_NUMPY, default=str)
+    except ImportError:
+        return json.dumps(obj, default=str).encode("utf-8")
+
+
 @app.get("/graph")
 def get_full_graph():
     """Returns the raw nodes and edges for visualization"""
-    nodes, edges = _collect_graph_nodes_and_edges()
-    return {"nodes": nodes, "edges": edges}
+    def build():
+        nodes, edges = _collect_graph_nodes_and_edges()
+        return {"nodes": nodes, "edges": edges}
+    return _cached_payload("graph", build)
 
 
 @app.get("/graph/condensed")
 def get_condensed_graph():
+    return _cached_payload("condensed", _build_condensed_graph)
+
+
+def _build_condensed_graph():
     """
     Returns a 3-level hierarchical graph for cleaner visualization.
     
@@ -413,7 +483,7 @@ def get_condensed_graph():
             "id": node_id,
             "name": node.get("name", node_id),
             "type": node.get("type", "function"),
-            "risk_level": _risk_level_from_degree(degree),
+            "risk_level": _entity_risk_level(node_id, degree),
             "complexity": complexity,
             "degree": degree,
             "line": line,
@@ -490,170 +560,6 @@ def get_condensed_graph():
         "entity_edges": filtered_entity_edges,
     }
 
-    # Legacy implementation (kept unreachable for rollback safety).
-    cg = graph_db["code_graph"]
-    store = cg.store
-
-    # ── Collect all nodes and edges ──────────────────────────────
-    all_nodes = []
-    for node_id in store.get_all_nodes():
-        nd = store.get_node_data(node_id)
-        all_nodes.append({"id": node_id, **(nd or {})})
-
-    all_edges = []
-    for node_id in store.get_all_nodes():
-        for succ in store.successors(node_id):
-            all_edges.append({"source": node_id, "target": succ})
-
-    # ── Helper: normalise file path to forward-slash, strip leading ./ ──
-    def _norm(file_path: str) -> str:
-        p = file_path.replace("\\", "/").lstrip("./")
-        return p
-
-    # ── Helper: derive directory key (first 2 segments) ─────────
-    def _dir_key(file_path: str) -> str:
-        p = _norm(file_path)
-        parts = p.split("/")
-        if len(parts) <= 2:
-            # e.g. "debug_chroma.py" → "root" or "backend/ai" stays as-is
-            if len(parts) == 1:
-                return "root"
-            return parts[0] if parts[0] != "" else "root"
-        return "/".join(parts[:2])
-
-    def _file_key(file_path: str) -> str:
-        return _norm(file_path)
-
-    # ── Build node-id → file/dir mappings ───────────────────────
-    node_file_map = {}       # node_id → normalised file path
-    node_dir_map = {}        # node_id → directory key
-    for n in all_nodes:
-        fp = n.get("file", "") or ""
-        nf = _file_key(fp)
-        node_file_map[n["id"]] = nf
-        node_dir_map[n["id"]] = _dir_key(fp)
-
-    # ── Risk helpers ────────────────────────────────────────────
-    def _degree(node_id):
-        out = sum(1 for e in all_edges if e["source"] == node_id)
-        inn = sum(1 for e in all_edges if e["target"] == node_id)
-        return out + inn
-
-    def _risk_level(total_degree):
-        if total_degree >= 8:
-            return "CRITICAL"
-        if total_degree >= 5:
-            return "HIGH"
-        if total_degree >= 2:
-            return "MEDIUM"
-        return "LOW"
-
-    RISK_ORDER = {"LOW": 0, "MEDIUM": 1, "HIGH": 2, "CRITICAL": 3}
-
-    def _highest_risk(levels):
-        if not levels:
-            return "LOW"
-        return max(levels, key=lambda r: RISK_ORDER.get(r, 0))
-
-    # ── Group entities by file ──────────────────────────────────
-    entities_by_file: dict = {}   # file_key → [entity dicts]
-    for n in all_nodes:
-        fk = node_file_map[n["id"]]
-        entities_by_file.setdefault(fk, [])
-        deg = _degree(n["id"])
-        complexity = 0
-        if isinstance(n.get("complexity"), dict):
-            complexity = n["complexity"].get("cyclomatic", 0)
-        elif isinstance(n.get("complexity"), (int, float)):
-            complexity = n["complexity"]
-        entities_by_file[fk].append({
-            "id": n["id"],
-            "name": n.get("name", n["id"]),
-            "type": n.get("type", "function"),
-            "risk_level": _risk_level(deg),
-            "complexity": complexity,
-            "degree": deg,
-            "line": n.get("range", [0])[0] if n.get("range") else 0,
-        })
-
-    # ── Build file nodes ────────────────────────────────────────
-    file_nodes = {}  # file_key → file node dict
-    for fk, entities in entities_by_file.items():
-        risks = [e["risk_level"] for e in entities]
-        total_cx = sum(e["complexity"] for e in entities)
-        file_nodes[fk] = {
-            "id": fk,
-            "type": "file",
-            "label": fk.split("/")[-1] if "/" in fk else fk,
-            "full_path": fk,
-            "directory": _dir_key(".\\" + fk.replace("/", "\\")),
-            "entity_count": len(entities),
-            "risk_level": _highest_risk(risks),
-            "total_complexity": total_cx,
-        }
-
-    # ── Build file-to-file edges (deduplicated, weighted) ───────
-    file_edge_counts: dict = {}   # (src_file, tgt_file) → count
-    for e in all_edges:
-        sf = node_file_map.get(e["source"], "")
-        tf = node_file_map.get(e["target"], "")
-        if sf and tf and sf != tf:
-            key = (sf, tf)
-            file_edge_counts[key] = file_edge_counts.get(key, 0) + 1
-
-    file_edges = [
-        {"source": k[0], "target": k[1], "weight": v}
-        for k, v in file_edge_counts.items()
-    ]
-
-    # ── Group files by directory ────────────────────────────────
-    files_by_directory: dict = {}
-    for fk, fnode in file_nodes.items():
-        dk = fnode["directory"]
-        files_by_directory.setdefault(dk, [])
-        files_by_directory[dk].append(fnode)
-
-    # ── Build directory nodes ───────────────────────────────────
-    directory_nodes = []
-    for dk, fnodes in files_by_directory.items():
-        risks = [fn["risk_level"] for fn in fnodes]
-        total_entities = sum(fn["entity_count"] for fn in fnodes)
-        total_cx = sum(fn["total_complexity"] for fn in fnodes)
-        directory_nodes.append({
-            "id": dk,
-            "type": "directory",
-            "label": dk,
-            "file_count": len(fnodes),
-            "entity_count": total_entities,
-            "risk_level": _highest_risk(risks),
-            "total_complexity": total_cx,
-        })
-
-    # ── Build directory-to-directory edges (deduplicated) ───────
-    dir_edge_counts: dict = {}
-    for e in all_edges:
-        sd = node_dir_map.get(e["source"], "")
-        td = node_dir_map.get(e["target"], "")
-        if sd and td and sd != td:
-            key = (sd, td)
-            dir_edge_counts[key] = dir_edge_counts.get(key, 0) + 1
-
-    directory_edges = [
-        {"source": k[0], "target": k[1], "weight": v}
-        for k, v in dir_edge_counts.items()
-    ]
-
-    # ── Entity-level edges (original) ───────────────────────────
-    entity_edges = all_edges
-
-    return {
-        "directory_nodes": directory_nodes,
-        "directory_edges": directory_edges,
-        "files_by_directory": files_by_directory,
-        "file_edges": file_edges,
-        "entities_by_file": entities_by_file,
-        "entity_edges": entity_edges,
-    }
 
 
 @app.get("/blast-radius/{function_name:path}/explain")
@@ -676,7 +582,7 @@ async def explain_blast_radius(function_name: str):
             complexity_data[entity_id] = node["complexity"]
     
     # Calculate full impact assessment using preloaded CodeGraph + git risk
-    git_risk = graph_db.get("git_risk")
+    git_risk = _get_git_risk()
     impact = cg.calculate_blast_radius(resolved_id, complexity_data, git_risk_analyzer=git_risk)
     impact_dict = impact.to_dict()
 
@@ -721,7 +627,7 @@ def get_git_risk(file_path: str):
     Returns change frequency, bus factor, unique authors,
     and commit history analysis.
     """
-    git_risk = graph_db.get("git_risk")
+    git_risk = _get_git_risk()
     if not git_risk:
         raise HTTPException(
             status_code=503,
@@ -1084,7 +990,7 @@ def reparse_and_reload(repo_path: str, repo_name: str):
         upload_state["step_times"]["building"] = {"start": _time.time(), "end": None}
 
         # Save repo_graph.json (compact, no indent for speed)
-        with open(INPUT_FILE, "w") as f:
+        with open(_graph_file(), "w") as f:
             json.dump(all_entities, f, separators=(",", ":"))
 
         # Rebuild in-memory graph
@@ -1113,12 +1019,8 @@ def reparse_and_reload(repo_path: str, repo_name: str):
         except Exception as e:
             print(f"Warning: Failed to reset analyzer: {e}")
 
-        try:
-            from backend.git.git_risk_analyzer import get_git_risk_analyzer
-            graph_db["git_risk"] = get_git_risk_analyzer(REPO_PATH)
-        except Exception as e:
-            print(f"Warning: Failed to refresh git risk analyzer: {e}")
-            graph_db["git_risk"] = None
+        # Git risk for the new repo is rebuilt lazily on first use
+        _reset_git_risk()
 
         upload_state["step_times"]["building"]["end"] = _time.time()
         upload_state["progress"] = 100

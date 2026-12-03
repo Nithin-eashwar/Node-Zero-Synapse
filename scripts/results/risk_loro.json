@@ -1,0 +1,68 @@
+{
+ "click": {
+  "refit_six_factors": 0.665,
+  "size_complexity_history": 0.692,
+  "size_complexity_history_coef": {
+   "log_loc": 1.121,
+   "complexity_risk": -0.065,
+   "change_frequency_risk": -0.016,
+   "log_past_bugfix": 0.128,
+   "centrality_risk": 0.063
+  },
+  "all_features": 0.697,
+  "size_plus_function_history": 0.69,
+  "size_plus_function_history_coef": {
+   "log_loc": 1.201,
+   "complexity_risk": -0.063,
+   "log_past_func_changes": -0.123,
+   "log_past_func_bugfix": 0.071
+  },
+  "function_history_only": 0.564,
+  "synapse_risk": 0.664,
+  "loc": 0.69
+ },
+ "flask": {
+  "refit_six_factors": 0.647,
+  "size_complexity_history": 0.727,
+  "size_complexity_history_coef": {
+   "log_loc": 0.724,
+   "complexity_risk": 0.066,
+   "change_frequency_risk": -0.002,
+   "log_past_bugfix": 0.167,
+   "centrality_risk": 0.065
+  },
+  "all_features": 0.7,
+  "size_plus_function_history": 0.735,
+  "size_plus_function_history_coef": {
+   "log_loc": 0.752,
+   "complexity_risk": 0.043,
+   "log_past_func_changes": 0.05,
+   "log_past_func_bugfix": 0.037
+  },
+  "function_history_only": 0.577,
+  "synapse_risk": 0.638,
+  "loc": 0.736
+ },
+ "requests": {
+  "refit_six_factors": 0.745,
+  "size_complexity_history": 0.815,
+  "size_complexity_history_coef": {
+   "log_loc": 0.685,
+   "complexity_risk": 0.042,
+   "change_frequency_risk": -0.121,
+   "log_past_bugfix": 0.326,
+   "centrality_risk": 0.049
+  },
+  "all_features": 0.757,
+  "size_plus_function_history": 0.814,
+  "size_plus_function_history_coef": {
+   "log_loc": 0.706,
+   "complexity_risk": 0.042,
+   "log_past_func_changes": -0.033,
+   "log_past_func_bugfix": 0.081
+  },
+  "function_history_only": 0.654,
+  "synapse_risk": 0.708,
+  "loc": 0.814
+ }
+}

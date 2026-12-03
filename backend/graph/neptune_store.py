@@ -210,7 +210,7 @@ class NeptuneStore(BaseGraphStore):
 
     # ─── Analysis ─────────────────────────────────
 
-    def betweenness_centrality(self) -> Dict[str, float]:
+    def betweenness_centrality(self, k: Optional[int] = None) -> Dict[str, float]:
         """
         Approximate betweenness centrality.
         
@@ -228,7 +228,7 @@ class NeptuneStore(BaseGraphStore):
         for node in nodes:
             for succ in self.successors(node):
                 G.add_edge(node, succ)
-        return nx.betweenness_centrality(G)
+        return nx.betweenness_centrality(G, k=k, seed=0) if k and k < G.number_of_nodes() else nx.betweenness_centrality(G)
 
     def find_cycles(self) -> List[List[str]]:
         """

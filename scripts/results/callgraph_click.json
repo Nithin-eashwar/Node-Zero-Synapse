@@ -1,0 +1,734 @@
+{
+  "repo": "C:\\Users\\Nithin\\synapse-eval\\repos\\click\\src\\click",
+  "entities": 574,
+  "oracle": {
+    "call_sites_in_functions": 1842,
+    "oracle_in_repo": 583,
+    "oracle_external_or_other": 1207,
+    "edges": 499
+  },
+  "resolvers": {
+    "legacy": {
+      "precision": 0.7638,
+      "recall": 0.8617,
+      "f1": 0.8098,
+      "tp": 430,
+      "predicted": 563,
+      "oracle": 499,
+      "resolution_stats": {
+        "resolver": "legacy",
+        "resolved": 702,
+        "ambiguous_dropped": 0,
+        "unresolved": 1148
+      },
+      "false_positive_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:CliRunner.invoke",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:BytesIOCopy.flush"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:Choice.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.fail"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_compat.py:open_stream",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\utils.py:_LazyFile.open"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Option.prompt_for_value",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.process_value"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:_NumberRangeBase.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.convert"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:_FDCapture.stop",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.close"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:Path.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.to_info_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:EchoingStdin._echo",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\formatting.py:HelpFormatter.write"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:BoolParamType.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.fail"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_winconsole.py:ConsoleStream.writelines",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\formatting.py:HelpFormatter.write"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Option.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Argument.get_help_spec",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.make_metavar"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.type_cast_value",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.convert"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:FuncParamType.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.fail"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:Path.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.fail"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:_pipepager",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\utils.py:_LazyFile.open"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Option.get_help_record",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.get_help_spec"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:ProgressBar.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_compat.py:_NonClosingTextIOWrapper.isatty"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_winconsole.py:ConsoleStream.write",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\formatting.py:HelpFormatter.write"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:FuncParamType.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.to_info_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:CliRunner.invoke",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\formatting.py:HelpFormatter.getvalue"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:Editor.edit",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\formatting.py:HelpFormatter.write"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\exceptions.py:FileError.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:_FDCapture.start",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:File"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:get_pager_file",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:BytesIOCopy.flush"
+        ]
+      ],
+      "missed_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\utils.py:_LazyFile.close_intelligently",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\utils.py:_LazyFile.close"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.get_usage",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.get_usage"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\exceptions.py:NoArgsIsHelpError.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\exceptions.py:UsageError.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command._main_shell_completion",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\shell_completion.py:shell_complete"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Argument.get_help_record",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Argument.get_help_spec"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\exceptions.py:UsageError.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\exceptions.py:ClickException.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Option.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.to_info_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\exceptions.py:BadOptionUsage.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\exceptions.py:UsageError.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_winconsole.py:ConsoleStream.writelines",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_winconsole.py:ConsoleStream.write"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Group.invoke",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.invoke"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Option.get_help_record",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Option.get_help_spec"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Group.command",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\decorators.py:command"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:_NumberRangeBase.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:_NumberParamTypeBase.convert"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\exceptions.py:NoSuchCommand.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\exceptions.py:UsageError.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.main",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.invoke"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:Tuple.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.fail"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:Tuple.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.to_info_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Option.prompt_for_value",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Option.get_default"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.to_info_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:CommandCollection.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Group.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:_PagerWriter.writelines",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:_PagerWriter.write"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:DateTime.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.to_info_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_compat.py:_AtomicFile.__exit__",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_compat.py:_AtomicFile.close"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:get_pager_file",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:_PagerWriter.flush"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Option.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.__init__"
+        ]
+      ]
+    },
+    "scoped": {
+      "precision": 0.9366,
+      "recall": 0.7996,
+      "f1": 0.8627,
+      "tp": 399,
+      "predicted": 426,
+      "oracle": 499,
+      "resolution_stats": {
+        "resolver": "scoped",
+        "resolved": 525,
+        "ambiguous_dropped": 131,
+        "unresolved": 1194
+      },
+      "false_positive_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:CliRunner.invoke",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\formatting.py:HelpFormatter.getvalue"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:_FDCapture.stop",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:EchoingStdin.read"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\shell_completion.py:_resolve_context",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Group.resolve_command"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\parser.py:_OptionParser.add_option",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:ProgressBar.update"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_compat.py:_FixupStream.read1",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:EchoingStdin.read"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.process_value",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:ProgressBar.update"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.invoke",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:ProgressBar.update"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_winconsole.py:_get_windows_console_stream",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:_NamedTextIOWrapper.fileno"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:Editor.edit_files",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:ProgressBar.update"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:_FDCapture.start",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:_NamedTextIOWrapper.fileno"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_compat.py:_is_binary_reader",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:EchoingStdin.read"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:Editor.edit",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\utils.py:_LazyFile.open"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:CommandCollection.list_commands",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:ProgressBar.update"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:open_url",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\utils.py:_LazyFile.open"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_compat.py:_wrap_io_open",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\utils.py:_LazyFile.open"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command._main_shell_completion",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.exit"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Group.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:ProgressBar.update"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:_resolve_pager_command",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:Path"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Option.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:ProgressBar.update"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_compat.py:_FixupStream.readable",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:EchoingStdin.read"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\utils.py:_LazyFile.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\utils.py:_LazyFile.open"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Option.get_help_extra",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:_NumberRangeBase._describe_range"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_compat.py:open_stream",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\utils.py:_LazyFile.open"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_winconsole.py:_is_console",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:_NamedTextIOWrapper.fileno"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:CliRunner.make_env",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:ProgressBar.update"
+        ]
+      ],
+      "missed_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Option.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.to_info_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\shell_completion.py:BashComplete.source",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\shell_completion.py:ShellComplete.source"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Option.resolve_envvar_value",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.resolve_envvar_value"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:Path.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.fail"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:CommandCollection.list_commands",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Group.list_commands"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:_NumberRangeBase.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:_NumberParamTypeBase.convert"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.to_info_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\parser.py:_OptionParser._process_args_for_args",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\parser.py:_Argument.process"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Group.invoke",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.invoke"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\termui.py:pause",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_compat.py:isatty"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:Tuple.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.to_info_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\termui.py:edit",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:Editor.edit"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Option.prompt_for_value",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\termui.py:prompt"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\exceptions.py:FileError.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\exceptions.py:ClickException.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.parse_args",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.fail"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\termui.py:get_pager_file",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:get_pager_file"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\decorators.py:pass_context",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\globals.py:get_current_context"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.make_metavar",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.get_metavar"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\shell_completion.py:shell_complete",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\shell_completion.py:get_completion_class"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Option.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:_NumberRangeBase.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.fail"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Group.group",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\decorators.py:group"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Group.invoke",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.invoke"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\termui.py:prompt",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:convert_type"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Argument.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.__init__"
+        ]
+      ]
+    },
+    "typed": {
+      "precision": 0.9829,
+      "recall": 0.9218,
+      "f1": 0.9514,
+      "tp": 460,
+      "predicted": 468,
+      "oracle": 499,
+      "resolution_stats": {
+        "resolver": "typed",
+        "resolved": 468,
+        "ambiguous_dropped": 0,
+        "unresolved": 0,
+        "python": {
+          "call_sites": 1850,
+          "unresolved": 1243,
+          "typed": 518,
+          "known_type_external_method": 51,
+          "fallback_unique_name": 38
+        }
+      },
+      "false_positive_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Option.get_help_extra",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:_NumberRangeBase._describe_range"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.to_info_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_winconsole.py:_get_windows_console_stream",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:_NamedTextIOWrapper.fileno"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\shell_completion.py:_resolve_context",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Group.resolve_command"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_winconsole.py:_is_console",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:_NamedTextIOWrapper.fileno"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:_FDCapture.start",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:_NamedTextIOWrapper.fileno"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command._main_shell_completion",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.exit"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\testing.py:CliRunner.invoke",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\formatting.py:HelpFormatter.getvalue"
+        ]
+      ],
+      "missed_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:UUIDParameterType.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.fail"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:File.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.fail"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:Tuple.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.to_info_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\shell_completion.py:ShellComplete.get_completions",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.shell_complete"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:_NumberRangeBase.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.fail"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\parser.py:_OptionParser._match_short_opt",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\parser.py:_Option.process"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\exceptions.py:MissingParameter.format_message",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.get_missing_message"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:File.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.to_info_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\shell_completion.py:shell_complete",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\shell_completion.py:ShellComplete.source"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.shell_complete",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.shell_complete"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\parser.py:_OptionParser._match_long_opt",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\parser.py:_Option.process"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:_NumberRangeBase.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.to_info_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:Choice.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.fail"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:BoolParamType.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.fail"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:Choice.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.to_info_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:_complete_visible_commands",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Group.list_commands"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.format_arguments",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.get_help_record"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:_complete_visible_commands",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Group.get_command"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\termui.py:get_pager_file",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\_termui_impl.py:get_pager_file"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.format_options",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.get_help_record"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:FloatRange.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:_NumberRangeBase.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:Path.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.to_info_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.invoke",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.get_default"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.make_metavar",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.get_metavar"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Argument.make_metavar",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.get_metavar"
+        ]
+      ]
+    },
+    "typed-strict": {
+      "precision": 0.9977,
+      "recall": 0.8818,
+      "f1": 0.9362,
+      "tp": 440,
+      "predicted": 441,
+      "oracle": 499,
+      "resolution_stats": {
+        "resolver": "typed-strict",
+        "resolved": 441,
+        "ambiguous_dropped": 0,
+        "unresolved": 0,
+        "python": {
+          "call_sites": 1850,
+          "unresolved": 1281,
+          "typed": 518,
+          "known_type_external_method": 51
+        }
+      },
+      "false_positive_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.to_info_dict"
+        ]
+      ],
+      "missed_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.parse_args",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\parser.py:_OptionParser.parse_args"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:File.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.fail"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Group.shell_complete",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.get_short_help_str"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\decorators.py:confirmation_option",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.abort"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:Path.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.fail"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.invoke",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.get_default"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:_complete_visible_commands",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Group.get_command"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\decorators.py:version_option",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.exit"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.format_options",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.get_help_record"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.main",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.exit"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.to_info_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:DateTime.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.to_info_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:_NumberRangeBase.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.fail"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.format_arguments",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.get_help_record"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\shell_completion.py:_resolve_incomplete",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.get_params"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:BoolParamType.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.fail"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\parser.py:_OptionParser._process_args_for_args",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\parser.py:_Argument.process"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\shell_completion.py:shell_complete",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\shell_completion.py:ShellComplete.source"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.get_help",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\formatting.py:HelpFormatter.getvalue"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.collect_usage_pieces",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Parameter.get_usage_pieces"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:_NumberRangeBase.to_info_dict",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.to_info_dict"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Group.format_commands",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Command.get_short_help_str"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:FloatRange.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:_NumberRangeBase.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:Choice.convert",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\types.py:ParamType.fail"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\decorators.py:help_option",
+          "C:/Users/Nithin/synapse-eval/repos/click/src/click\\core.py:Context.exit"
+        ]
+      ]
+    }
+  },
+  "seconds": 44.1
+}

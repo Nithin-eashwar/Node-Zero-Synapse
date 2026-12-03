@@ -74,7 +74,9 @@ class NetworkXStore(BaseGraphStore):
 
     # ─── Analysis ─────────────────────────────────
 
-    def betweenness_centrality(self) -> Dict[str, float]:
+    def betweenness_centrality(self, k: Optional[int] = None) -> Dict[str, float]:
+        if k is not None and k < self._graph.number_of_nodes():
+            return nx.betweenness_centrality(self._graph, k=k, seed=0)
         return nx.betweenness_centrality(self._graph)
 
     def find_cycles(self) -> List[List[str]]:

@@ -221,3 +221,7 @@ dummy_repo/
 *.old
 *.orig
 .cache/
+
+# Synapse evaluation scratch
+scripts/.chroma_ablation/
+scripts/dev/*.log

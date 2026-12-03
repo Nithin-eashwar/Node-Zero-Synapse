@@ -1,0 +1,662 @@
+{
+  "repo": "C:\\Users\\Nithin\\synapse-eval\\repos\\flask\\src\\flask",
+  "entities": 316,
+  "oracle": {
+    "call_sites_in_functions": 971,
+    "oracle_in_repo": 211,
+    "oracle_external_or_other": 664,
+    "edges": 191
+  },
+  "resolvers": {
+    "legacy": {
+      "precision": 0.654,
+      "recall": 0.9005,
+      "f1": 0.7577,
+      "tp": 172,
+      "predicted": 263,
+      "oracle": 191,
+      "resolution_stats": {
+        "resolver": "legacy",
+        "resolved": 347,
+        "ambiguous_dropped": 0,
+        "unresolved": 638
+      },
+      "false_positive_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\helpers.py:stream_with_context",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:DefaultJSONProvider.dumps",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.dumps"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.update_template_context",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:AppContext.copy"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.__repr__",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\config.py:Config.__repr__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\app.py:App._find_error_handler",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TaggedJSONSerializer.dumps",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:JSONTag.tag"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:dumps",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.setdefault"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:has_request_context",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TaggedJSONSerializer.dumps",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.dumps"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\helpers.py:get_flashed_messages",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.pop"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\blueprints.py:BlueprintSetupState.add_url_rule",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.setdefault"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\config.py:Config.from_file",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.load"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\app.py:App.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\cli.py:FlaskGroup.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.setdefault"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:copy_current_request_context",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sessions.py:SecureCookieSessionInterface.open_session",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\cli.py:AppGroup.command",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.pop"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:AppContext.pop",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\blueprints.py:Blueprint.register",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\cli.py:AppGroup.command"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\cli.py:FlaskGroup._load_plugin_commands",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\cli.py:AppGroup.command"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\debughelpers.py:FormDataRoutingRedirect.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\templating.py:DispatchingJinjaLoader._get_source_explained",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\templating.py:DispatchingJinjaLoader.get_source"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\blueprints.py:Blueprint.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\helpers.py:abort",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TagTuple.to_json",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:JSONTag.tag"
+        ]
+      ],
+      "missed_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\blueprints.py:Blueprint.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\scaffold.py:Scaffold.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.wsgi_app",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:AppContext.pop"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TagDict.to_json",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TaggedJSONSerializer.tag"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TaggedJSONSerializer.dumps",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:dumps"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\blueprints.py:Blueprint.send_static_file",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\blueprints.py:Blueprint.get_send_file_max_age"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:PassDict.to_json",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TaggedJSONSerializer.tag"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:PassList.to_json",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TaggedJSONSerializer.tag"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\scaffold.py:setupmethod",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\scaffold.py:Scaffold._check_setup_finished"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:DefaultJSONProvider.response",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:DefaultJSONProvider.dumps"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\helpers.py:redirect",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\app.py:App.redirect"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TaggedJSONSerializer.loads",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:loads"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\blueprints.py:Blueprint.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\blueprints.py:Blueprint.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\app.py:App.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TagTuple.to_json",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TaggedJSONSerializer.tag"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:AppContext.__exit__",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:AppContext.pop"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TaggedJSONSerializer.dumps",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TaggedJSONSerializer.tag"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.test_client",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\testing.py:FlaskClient"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.test_cli_runner",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\testing.py:FlaskCliRunner"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\app.py:App.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\scaffold.py:Scaffold.__init__"
+        ]
+      ]
+    },
+    "scoped": {
+      "precision": 0.7718,
+      "recall": 0.8325,
+      "f1": 0.801,
+      "tp": 159,
+      "predicted": 206,
+      "oracle": 191,
+      "resolution_stats": {
+        "resolver": "scoped",
+        "resolved": 267,
+        "ambiguous_dropped": 45,
+        "unresolved": 673
+      },
+      "false_positive_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\blueprints.py:BlueprintSetupState.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\helpers.py:stream_with_context",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:has_app_context",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\config.py:Config.from_file",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\testing.py:FlaskClient.open"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:copy_current_request_context",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.run",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.setdefault"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\cli.py:shell_command",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\testing.py:FlaskClient.open"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\app.py:App._find_error_handler",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\config.py:Config.from_envvar",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\templating.py:DispatchingJinjaLoader._get_source_fast",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\templating.py:DispatchingJinjaLoader.get_source"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\cli.py:FlaskGroup.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.setdefault"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:DefaultJSONProvider.dumps",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.setdefault"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\helpers.py:get_load_dotenv",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.update_template_context",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:AppContext.copy"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:dumps",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.setdefault"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\templating.py:DispatchingJinjaLoader._get_source_explained",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\templating.py:DispatchingJinjaLoader.get_source"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:DefaultJSONProvider.response",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.setdefault"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\config.py:Config.from_pyfile",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\testing.py:FlaskClient.open"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\blueprints.py:Blueprint.register",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:AppContext.copy"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.run",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\testing.py:FlaskClient.open",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:AppContext.copy"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:AppContext.pop",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\helpers.py:flash",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:has_request_context",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.get"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\helpers.py:get_debug_flag",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:_AppCtxGlobals.get"
+        ]
+      ],
+      "missed_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TagTuple.to_json",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TaggedJSONSerializer.tag"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TaggedJSONSerializer.untag",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:JSONTag.to_python"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\scaffold.py:setupmethod",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\scaffold.py:Scaffold._check_setup_finished"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:loads",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.loads"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.wsgi_app",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:AppContext.pop"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TaggedJSONSerializer.tag",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:JSONTag.tag"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:PassList.to_json",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TaggedJSONSerializer.tag"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\blueprints.py:Blueprint.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\scaffold.py:Scaffold.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:PassDict.to_json",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TaggedJSONSerializer.tag"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\cli.py:with_appcontext",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\cli.py:ScriptInfo.load_app"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:dumps",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.dumps"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.make_response",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.response"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\templating.py:_stream",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\helpers.py:stream_with_context"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\helpers.py:url_for",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.url_for"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:AppContext._get_session",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sessions.py:SessionInterface.open_session"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\blueprints.py:Blueprint.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\blueprints.py:Blueprint.__init__"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TaggedJSONSerializer.dumps",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:dumps"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TagDict.to_json",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TaggedJSONSerializer.tag"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.process_response",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sessions.py:SessionInterface.save_session"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\testing.py:EnvironBuilder.json_dumps",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.dumps"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.send_static_file"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:jsonify",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.response"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.test_cli_runner",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\testing.py:FlaskCliRunner"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:load",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.load"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\app.py:App.__init__"
+        ]
+      ]
+    },
+    "typed": {
+      "precision": 0.9724,
+      "recall": 0.9215,
+      "f1": 0.9462,
+      "tp": 176,
+      "predicted": 181,
+      "oracle": 191,
+      "resolution_stats": {
+        "resolver": "typed",
+        "resolved": 181,
+        "ambiguous_dropped": 0,
+        "unresolved": 0,
+        "python": {
+          "call_sites": 985,
+          "unresolved": 726,
+          "typed": 188,
+          "known_type_external_method": 40,
+          "fallback_unique_name": 31
+        }
+      },
+      "false_positive_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\cli.py:with_appcontext",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\testing.py:FlaskCliRunner.invoke"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:DefaultJSONProvider.dumps",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:dumps"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\templating.py:DispatchingJinjaLoader._get_source_fast",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\templating.py:DispatchingJinjaLoader.get_source"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:DefaultJSONProvider.loads",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:loads"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\templating.py:DispatchingJinjaLoader._get_source_explained",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\templating.py:DispatchingJinjaLoader.get_source"
+        ]
+      ],
+      "missed_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\testing.py:EnvironBuilder.json_dumps",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.dumps"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:loads",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.loads"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:dumps",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.dumps"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:load",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.load"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\helpers.py:url_for",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.url_for"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TaggedJSONSerializer.untag",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:JSONTag.to_python"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\helpers.py:make_response",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.make_response"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:copy_current_request_context",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:AppContext.copy"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\scaffold.py:setupmethod",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\scaffold.py:Scaffold._check_setup_finished"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.wsgi_app",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:AppContext.pop"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:jsonify",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.response"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:dump",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.dump"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:AppContext._get_session",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sessions.py:SessionInterface.open_session"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\helpers.py:redirect",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\app.py:App.redirect"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.send_static_file"
+        ]
+      ]
+    },
+    "typed-strict": {
+      "precision": 0.9879,
+      "recall": 0.8534,
+      "f1": 0.9157,
+      "tp": 163,
+      "predicted": 165,
+      "oracle": 191,
+      "resolution_stats": {
+        "resolver": "typed-strict",
+        "resolved": 165,
+        "ambiguous_dropped": 0,
+        "unresolved": 0,
+        "python": {
+          "call_sites": 985,
+          "unresolved": 757,
+          "typed": 188,
+          "known_type_external_method": 40
+        }
+      },
+      "false_positive_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:DefaultJSONProvider.loads",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:loads"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:DefaultJSONProvider.dumps",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:dumps"
+        ]
+      ],
+      "missed_samples": [
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.wsgi_app",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:AppContext.push"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:AppContext._get_session",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sessions.py:SessionInterface.open_session"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:load",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.load"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\cli.py:FlaskGroup.get_command",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.app_context"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\helpers.py:url_for",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.url_for"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:jsonify",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.response"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:loads",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.loads"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\testing.py:EnvironBuilder.json_dumps",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.dumps"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\cli.py:shell_command",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.make_shell_context"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\cli.py:with_appcontext",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.app_context"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.__init__",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.send_static_file"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\cli.py:with_appcontext",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\cli.py:ScriptInfo.load_app"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\templating.py:_render",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.update_template_context"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:copy_current_request_context",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.ensure_sync"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\scaffold.py:setupmethod",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\scaffold.py:Scaffold._check_setup_finished"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\cli.py:FlaskGroup.list_commands",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\cli.py:ScriptInfo.load_app"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\views.py:MethodView.dispatch_request",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.ensure_sync"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:copy_current_request_context",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:AppContext.copy"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\templating.py:_stream",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.update_template_context"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:dumps",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.dumps"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\app.py:Flask.wsgi_app",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:AppContext.pop"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\ctx.py:AppContext._get_session",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sessions.py:SessionInterface.make_null_session"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\blueprints.py:Blueprint.register",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\sansio\\blueprints.py:BlueprintSetupState.add_url_rule"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:TaggedJSONSerializer.untag",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\tag.py:JSONTag.to_python"
+        ],
+        [
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\__init__.py:dump",
+          "C:/Users/Nithin/synapse-eval/repos/flask/src/flask\\json\\provider.py:JSONProvider.dump"
+        ]
+      ]
+    }
+  },
+  "seconds": 30.2
+}

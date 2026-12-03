@@ -25,7 +25,6 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from backend.ai.rag import RAGPipeline  # noqa: E402
 from backend.graph.code_graph import build_dependency_graph  # noqa: E402
 from backend.ai.retrieval_orchestrator import p95  # noqa: E402
 
@@ -157,6 +156,7 @@ async def run_benchmark(args) -> int:
     graph_data = _load_json(graph_path)
     code_graph = build_dependency_graph(graph_data)
 
+    from backend.ai.rag import RAGPipeline  # heavy (torch/embeddings): import only when running an eval
     pipeline = RAGPipeline()
     pipeline.set_graph_context(code_graph.store, graph_data, repo_path=str(ROOT))
     pipeline.ensure_indexed(graph_data, force_reindex=False)

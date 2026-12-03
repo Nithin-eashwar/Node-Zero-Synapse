@@ -145,6 +145,13 @@ class BaseVectorStore(ABC):
             risk = "HIGH" if cyc > 10 else ("moderate" if cyc > 5 else "low")
             parts.append(f"Complexity: cyclomatic={cyc} cognitive={cog} LOC={loc} ({risk} risk)")
 
+        # Source code (see backend/ai/code_text.py)
+        from backend.ai.code_text import code_enabled, code_snippet
+        if code_enabled():
+            code = code_snippet(node)
+            if code:
+                parts.append("Code:\n" + code)
+
         return "\n".join(parts)
 
     def build_metadata(self, node: Dict, unique_id: str) -> Dict:
