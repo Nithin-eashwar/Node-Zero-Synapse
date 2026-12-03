@@ -14,6 +14,7 @@ Built for hackathon submission, the current project is a complete, runnable prod
 - [Running The Project Locally](#running-the-project-locally)
 - [UI Preview](#ui-preview)
 - [API Highlights](#api-highlights)
+- [Evaluation](#evaluation)
 - [Testing](#testing)
 
 ## Why Synapse Exists
@@ -48,7 +49,10 @@ Synapse addresses those problems with one workflow:
 - Extract entities such as functions, classes, imports, and relationships.
 - Build repository-wide dependency graphs.
 - Visualize graph structure at directory, file, and entity levels.
-- Calculate blast radius for a selected function.
+- Resolve calls with a type-aware Python resolver (imports, annotations, return types, inheritance), so edges point at the right definition.
+- Calculate blast radius for a selected function, following constructors and overridden methods.
+- Show files that historically change together (git co-change) next to the call-graph blast radius.
+- Flag likely bug-prone code with a size-based bug-likelihood score plus separate warnings (low test coverage, single author).
 - Generate AI explanations for impact and risk.
 
 ### 3. Smart Blame and Knowledge Risk
@@ -68,7 +72,7 @@ Synapse addresses those problems with one workflow:
 ### 5. AI Mentor
 
 - Ask questions about the indexed codebase in natural language.
-- Combine graph context with vector search for better answers.
+- Combine graph context (callers, callees, blast radius) with hybrid keyword + vector search over code.
 - Use AI to explain blast radius findings and system structure.
 - Support a private, low-friction learning workflow for developers.
 
@@ -140,7 +144,7 @@ flowchart TB
 - `backend/parsing` and `backend/graph` build the structural model used across features.
 - `backend/git` powers expertise, bus-factor, and knowledge-risk views.
 - `backend/governance` enforces layer boundaries and tracks architecture drift.
-- `backend/ai` combines graph context plus vector retrieval for grounded responses.
+- `backend/ai` combines graph context with hybrid (BM25 + vector) retrieval for grounded responses.
 
 ## Tech Stack
 
@@ -176,7 +180,7 @@ flowchart TB
 - ChromaDB
 - LangChain
 - sentence-transformers
-- Google Generative AI integration
+- Google Generative AI, AWS Bedrock, or NVIDIA NIM (selected with `LLM_PROVIDER`)
 - Optional AWS/OpenSearch abstractions for future deployment paths
 
 ## Repository Structure
@@ -201,9 +205,13 @@ Node-Zero-Synapse/
 │   ├── core/                shared logic used across app surfaces
 │   └── tui/                 terminal user interface for Synapse
 ├── scripts/
-│   └── index_codebase.py    offline indexing into ChromaDB
+│   ├── index_codebase.py    offline indexing into ChromaDB
+│   ├── eval/                evaluation scripts (see docs/eval)
+│   ├── bench/               performance benchmarks
+│   └── results/             raw evaluation results
 ├── uploads/                 uploaded or cloned repositories
 ├── dummy_repo/              sample repository for testing/demo use
+├── docs/eval/              evaluation write-ups with methods, numbers and caveats
 ├── design.md                system design reference
 ├── requirements.md          product requirements reference
 └── RUN_PROJECT.md           alternate run guide
@@ -229,7 +237,9 @@ Optional environment variables:
 
 ```env
 GOOGLE_API_KEY=your_key_here
+# or: LLM_PROVIDER=nvidia and NVIDIA_API_KEY=your_key_here (optional NVIDIA_MODEL)
 SYNAPSE_DISABLE_AI=0
+# EMBEDDING_DEVICE=auto|cpu|cuda
 CORS_ALLOW_ORIGINS=http://localhost:5173,http://127.0.0.1:5173
 ```
 
@@ -400,12 +410,31 @@ The expertise model blends several signals rather than relying on raw blame line
 
 This makes the recommendation closer to "who truly understands this area" than "who touched it last".
 
+## Evaluation
+
+Each claim below was measured on open-source code Synapse was not built on, against an independent source of truth
+(jedi static analysis, real git history, real test-suite failures, real GitHub fixes). Full methods, confidence
+intervals and caveats are in [`docs/eval/`](docs/eval/README.md); raw results are in `scripts/results/`.
+
+| What | Result | Write-up |
+|---|---|---|
+| Call-graph accuracy (flask, requests, click) | Call-edge F1 vs jedi 0.76-0.81 with name matching, **0.95-0.99** with the typed resolver | [callgraph_accuracy](docs/eval/callgraph_accuracy.md) |
+| Does graph context improve AI answers? (135 questions) | "Who calls X?" F1 **0.41 -> 0.89**; no change on questions whose answer is in the code itself | [answer_quality](docs/eval/answer_quality.md) |
+| Which files change together? (712 commits, time split) | Co-change recall@10 **0.72** vs 0.57 for a most-changed-files baseline; call-graph blast radius scored below that baseline for this task | [change_impact](docs/eval/change_impact.md) |
+| Code search on real issues (SWE-bench Lite, 63 issues) | Correct file in top 5 for **73%**, top 10 for 83%; a lexical reranker that cut top 5 to 21% is now off by default | [retrieval](docs/eval/retrieval.md) |
+| Blast radius vs real test failures (200 function knockouts) | Precise when it predicts (0.4-0.8) but misses most failures; following constructors/overrides doubled recall on click | [blast_mutation](docs/eval/blast_mutation.md) |
+| Risk score vs later bug fixes (3,571 functions) | The old blended score was beaten by lines of code; replaced by a size-based bug likelihood plus separate warnings | [risk_score](docs/eval/risk_score.md) |
+| Performance (sphinx, astropy) | Repeat graph requests ~2 s -> ~0.01 s; re-index after a one-file edit re-embeds 0.1-12.5% of entities | [performance](docs/eval/performance.md) |
+
+What did not work, kept for honesty: expanding search results with call-graph neighbours did not improve retrieval
+ranking (it helps when the graph's facts go into the prompt, not when it adds more search hits).
+
 ## Testing
 
 ### Backend
 
 ```bash
-pytest backend/tests -q
+pytest -q          # uses pytest.ini; ~45 tests, about 20 s, no AI or network needed
 ```
 
 ### Frontend
