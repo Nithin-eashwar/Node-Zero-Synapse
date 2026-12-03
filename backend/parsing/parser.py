@@ -579,7 +579,11 @@ def parse_file(file_path: str) -> ParsedFile:
     return result
 
 
-def scan_repository(path: str) -> List[ParsedFile]:
+_SKIP_DIRS = {".venv", "venv", ".git", "__pycache__", "node_modules", "site-packages", "chroma_db"}
+_TEST_DIRS = {"tests", "test"}
+
+
+def scan_repository(path: str, include_tests: bool = False, verbose: bool = True) -> List[ParsedFile]:
     """
     Scan a repository and parse all supported source files.
 
@@ -593,20 +597,25 @@ def scan_repository(path: str) -> List[ParsedFile]:
     Returns:
         List of ParsedFile objects
     """
-    print(f"[*] Scanning Repository: {path}...")
+    if verbose:
+        print(f"[*] Scanning Repository: {path}...")
+    skip = _SKIP_DIRS if include_tests else (_SKIP_DIRS | _TEST_DIRS)
     parsed_files = []
 
     _supported = (".py", ".java", ".cpp", ".cc", ".cxx", ".hpp", ".h")
 
     for root, dirs, files in os.walk(path):
         # Skip hidden and system directories
-        dirs[:] = [d for d in dirs if d not in [".venv", "venv", ".git", "__pycache__", "node_modules", "site-packages", "chroma_db", "tests"]]
+        # Test dirs are skipped by default (old behaviour); include_tests=True keeps them
+        # so blast radius can report which tests reach a changed function.
+        dirs[:] = [d for d in dirs if d not in skip]
 
         for file in files:
             if not file.endswith(_supported):
                 continue
             full_path = os.path.join(root, file)
-            print(f"  -> Parsing {file}...")
+            if verbose:
+                print(f"  -> Parsing {file}...")
             try:
                 parsed = parse_file(full_path)
                 parsed_files.append(parsed)

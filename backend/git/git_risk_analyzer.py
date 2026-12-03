@@ -11,6 +11,7 @@ to avoid repeated git operations.
 """
 
 import os
+import subprocess
 from collections import defaultdict
 from typing import Dict, Optional, Tuple
 from dataclasses import dataclass, field
@@ -34,117 +35,69 @@ class GitRiskAnalyzer:
     per-entity without repeated git operations.
     """
 
-    def __init__(self, repo_path: str):
+    def __init__(self, repo_path: str, as_of: Optional[int] = None, max_commits: int = 500,
+                 history=None):
+        """
+        Args:
+            repo_path: repository (any path inside it)
+            as_of: unix time to analyse "as of". Commits after it are ignored and recency is
+                measured from it, so past snapshots can be scored without seeing the future.
+                Default: now / latest commit.
+            max_commits: most recent commits considered (original behaviour: 500)
+            history: optional pre-loaded backend.git.history.GitHistory (tests / evaluation)
+        """
         self._repo_path = repo_path
+        self._as_of = as_of
+        self._max_commits = max_commits
+        self._history = history
         self._file_metrics: Dict[str, FileRiskMetrics] = {}
         self._max_change_count = 1  # For normalization
         self._analyzed = False
 
     def analyze(self) -> None:
         """
-        Scan git history and build file-level risk metrics.
-        
-        This runs once and caches all results. Subsequent calls
-        to get_change_frequency_risk / get_bus_factor_risk are instant.
+        Build file-level risk metrics from git history (one `git log` call, see backend/git/history.py).
+        Runs once; later lookups are instant.
         """
         if self._analyzed:
             return
+        from datetime import datetime, timezone
+        from backend.git.history import load_commits
 
-        try:
-            import git
-        except ImportError:
-            print("[GitRisk] gitpython not installed, using defaults")
-            self._analyzed = True
-            return
+        commits = self._history.commits if self._history is not None else None
+        if commits is None:
+            try:
+                top = subprocess.run(["git", "-C", self._repo_path, "rev-parse", "--show-toplevel"],
+                                     capture_output=True, text=True, check=True).stdout.strip()
+                commits = load_commits(top, until=self._as_of)
+            except Exception as e:
+                print(f"[GitRisk] No usable git history at {self._repo_path}: {e}")
+                self._analyzed = True
+                return
+        from backend.git.history import GitHistory
+        # co-change uses the full history up to as_of (more pairs = more reliable confidence)
+        self._cochange = self._history if self._history is not None else GitHistory(commits, as_of=self._as_of)
+        commits = commits[-self._max_commits:] if self._max_commits else commits
+        now = self._as_of if self._as_of is not None else int(datetime.now(timezone.utc).timestamp())
+        ninety_days_ago = now - 90 * 86400
 
-        try:
-            repo = git.Repo(self._repo_path, search_parent_directories=True)
-        except (git.InvalidGitRepositoryError, git.NoSuchPathError):
-            print(f"[GitRisk] No git repo found at {self._repo_path}, using defaults")
-            self._analyzed = True
-            return
-
-        print(f"[GitRisk] Analyzing git history at: {self._repo_path}")
-
-        # Collect per-file stats from git log
-        file_commits: Dict[str, list] = defaultdict(list)  # file -> [commit_info]
-        file_authors: Dict[str, set] = defaultdict(set)     # file -> {author_emails}
-        file_author_names: Dict[str, set] = defaultdict(set)
-
-        try:
-            # Walk last 500 commits for performance
-            for commit in repo.iter_commits(max_count=500):
-                author_email = commit.author.email if commit.author else "unknown"
-                author_name = commit.author.name if commit.author else "unknown"
-                committed_date = commit.committed_datetime
-
-                # Get files changed in this commit
-                try:
-                    if commit.parents:
-                        diffs = commit.parents[0].diff(commit)
-                    else:
-                        # Initial commit
-                        diffs = commit.diff(git.NULL_TREE)
-
-                    for diff in diffs:
-                        # Get the file path (handle renames)
-                        file_path = diff.b_path or diff.a_path
-                        if file_path and file_path.endswith(".py"):
-                            file_commits[file_path].append({
-                                "date": committed_date,
-                                "author": author_email,
-                            })
-                            file_authors[file_path].add(author_email)
-                            file_author_names[file_path].add(author_name)
-                except Exception:
-                    continue  # Skip problematic commits
-
-        except Exception as e:
-            print(f"[GitRisk] Error reading git history: {e}")
-            self._analyzed = True
-            return
-
-        # Build FileRiskMetrics for each file
-        from datetime import datetime, timezone, timedelta
-        now = datetime.now(timezone.utc)
-        ninety_days_ago = now - timedelta(days=90)
-
-        for file_path, commits in file_commits.items():
-            total = len(commits)
-            authors = file_authors[file_path]
-            
-            # Count recent changes (last 90 days)
-            recent = sum(
-                1 for c in commits
-                if c["date"].replace(tzinfo=timezone.utc) > ninety_days_ago
-            ) if commits else 0
-
-            # Days since last change
-            if commits:
-                dates = [c["date"] for c in commits]
-                latest = max(dates)
-                if latest.tzinfo is None:
-                    latest = latest.replace(tzinfo=timezone.utc)
-                days_since = (now - latest).days
-            else:
-                days_since = 365
-
+        per_file: Dict[str, list] = defaultdict(list)
+        for c in commits:
+            for f in set(c.files):
+                per_file[f].append(c)
+        for file_path, cs in per_file.items():
+            latest = max(c.time for c in cs)
             self._file_metrics[file_path] = FileRiskMetrics(
-                change_count=total,
-                unique_authors=len(authors),
-                author_names=list(file_author_names[file_path]),
-                days_since_last_change=days_since,
-                recent_change_ratio=recent / max(total, 1),
+                change_count=len(cs),
+                unique_authors=len({c.author for c in cs}),
+                author_names=sorted({c.author for c in cs}),
+                days_since_last_change=max(0, (now - latest) // 86400),
+                recent_change_ratio=sum(1 for c in cs if c.time > ninety_days_ago) / len(cs),
             )
-
-        # Track max for normalization
         if self._file_metrics:
-            self._max_change_count = max(
-                m.change_count for m in self._file_metrics.values()
-            )
-
+            self._max_change_count = max(m.change_count for m in self._file_metrics.values())
         self._analyzed = True
-        print(f"[GitRisk] Analyzed {len(self._file_metrics)} files from git history")
+        print(f"[GitRisk] Analyzed {len(self._file_metrics)} files from {len(commits)} commits")
 
     def get_change_frequency_risk(self, file_path: str) -> float:
         """
@@ -198,6 +151,27 @@ class GitRiskAnalyzer:
         else:
             return 0.1
 
+    def cochanged_with(self, file_path: str, top: int = 10, min_support: int = 2):
+        """Files that historically changed in the same commits: [(file, confidence, support)].
+        Evaluated on flask/requests/click history: see docs/eval/change_impact.md."""
+        self.analyze()
+        hist = getattr(self, "_cochange", None)
+        if hist is None:
+            return []
+        key = self._find_key(file_path, hist.cochange_commits)
+        return hist.cochanged_with(key, min_support=min_support, top=top) if key else []
+
+    @staticmethod
+    def _find_key(file_path: str, keys) -> Optional[str]:
+        normalized = file_path.replace("\\", "/")
+        if normalized in keys:
+            return normalized
+        best = None
+        for key in keys:
+            if normalized.endswith("/" + key) and (best is None or len(key) > len(best)):
+                best = key
+        return best
+
     def get_file_summary(self, file_path: str) -> Optional[Dict]:
         """Get a human-readable summary of git risk for a file."""
         self.analyze()
@@ -216,24 +190,18 @@ class GitRiskAnalyzer:
         }
 
     def _find_metrics(self, file_path: str) -> Optional[FileRiskMetrics]:
-        """Find metrics for a file, handling path normalization."""
-        # Direct match
+        """Find metrics for a file. Git paths are repo-relative; entity paths are often absolute,
+        so match on a whole path-segment suffix. (The old basename fallback was removed: it gave
+        every __init__.py the history of whichever __init__.py came first.)"""
         normalized = file_path.replace("\\", "/")
         if normalized in self._file_metrics:
             return self._file_metrics[normalized]
-
-        # Try basename match (entity metadata often has relative paths)
+        best = None
         for key, metrics in self._file_metrics.items():
-            if key.endswith(normalized) or normalized.endswith(key):
-                return metrics
-
-        # Try just filename
-        basename = os.path.basename(normalized)
-        for key, metrics in self._file_metrics.items():
-            if os.path.basename(key) == basename:
-                return metrics
-
-        return None
+            if normalized.endswith("/" + key) or key.endswith("/" + normalized):
+                if best is None or len(key) > len(best[0]):
+                    best = (key, metrics)
+        return best[1] if best else None
 
 
 # ─────────────────────────────────────────────

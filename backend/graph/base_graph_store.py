@@ -110,7 +110,7 @@ class BaseGraphStore(ABC):
     # ─────────────────────────────────────────────
 
     @abstractmethod
-    def betweenness_centrality(self) -> Dict[str, float]:
+    def betweenness_centrality(self, k: Optional[int] = None) -> Dict[str, float]:
         """Calculate betweenness centrality for all nodes."""
         ...
 
