@@ -7,6 +7,8 @@ Default is Google Gemini for local development.
 Set LLM_PROVIDER env var to switch:
     - "gemini"   → Google Gemini (default, requires GOOGLE_API_KEY)
     - "bedrock"  → Amazon Bedrock (requires AWS credentials)
+    - "nvidia"   → NVIDIA NIM hosted API, OpenAI-compatible (requires NVIDIA_API_KEY;
+                   optional NVIDIA_MODEL, default poolside/laguna-xs-2.1)
 
 Bedrock config env vars:
     AWS_REGION             (default: us-east-1)
@@ -33,6 +35,8 @@ def create_llm(temperature: float = 0.2, provider: Optional[str] = None):
     """
     provider = provider or os.getenv("LLM_PROVIDER", "gemini").lower()
 
+    if provider == "nvidia":
+        return _create_nvidia(temperature)
     if provider == "bedrock":
         return _create_bedrock(temperature)
     elif provider == "gemini":
@@ -40,7 +44,7 @@ def create_llm(temperature: float = 0.2, provider: Optional[str] = None):
     else:
         raise ValueError(
             f"Unknown LLM provider: '{provider}'. "
-            f"Supported: 'gemini', 'bedrock'"
+            f"Supported: 'gemini', 'bedrock', 'nvidia'"
         )
 
 
@@ -96,4 +100,30 @@ def _create_bedrock(temperature: float):
         return None
     except Exception as e:
         print(f"[LLM] Error initializing Bedrock: {e}")
+        return None
+
+
+def _create_nvidia(temperature: float):
+    """NVIDIA NIM (build.nvidia.com) via its OpenAI-compatible endpoint."""
+    api_key = os.getenv("NVIDIA_API_KEY")
+    if not api_key:
+        print("[LLM] Warning: NVIDIA_API_KEY not found. AI features disabled.")
+        return None
+    try:
+        from langchain_openai import ChatOpenAI
+
+        model = os.getenv("NVIDIA_MODEL", "poolside/laguna-xs-2.1")
+        llm = ChatOpenAI(
+            model=model,
+            api_key=api_key,
+            base_url=os.getenv("NVIDIA_BASE_URL", "https://integrate.api.nvidia.com/v1"),
+            temperature=temperature,
+            max_tokens=int(os.getenv("NVIDIA_MAX_TOKENS", "1024")),
+            timeout=60,
+            max_retries=3,
+        )
+        print(f"[LLM] Using NVIDIA NIM ({model})")
+        return llm
+    except ImportError:
+        print("[LLM] Error: langchain-openai not installed. Install with: pip install langchain-openai")
         return None

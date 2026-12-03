@@ -75,8 +75,16 @@ Answer:
         self.vector_store.add_nodes(nodes, embeddings)
         self.retrieval.index_nodes(nodes)
         self._indexed_node_count = len(nodes)
+        self._indexed_fingerprint = self._fingerprint(nodes)
         print("Indexing complete.")
         return len(nodes)
+
+    def _fingerprint(self, nodes) -> str:
+        import hashlib
+        h = hashlib.sha1()
+        for n in nodes:
+            h.update(self.vector_store.build_document(n).encode("utf-8", "replace") if hasattr(self.vector_store, "build_document") else repr(n).encode())
+        return h.hexdigest()
 
     def reset_index(self) -> None:
         """Clear the vector store before re-indexing the active repo."""
@@ -94,7 +102,9 @@ Answer:
 
         should_index = force_reindex
         if not should_index:
-            should_index = self._indexed_node_count != len(nodes)
+            # A count check missed edits that keep the number of entities the same (a changed
+            # function body left the index answering from old code). Compare content instead.
+            should_index = getattr(self, "_indexed_fingerprint", None) != self._fingerprint(nodes)
 
         if not should_index:
             try:
@@ -130,7 +140,10 @@ Answer:
         stage_ms["embed"] = round((time.perf_counter() - t0) * 1000.0, 3)
 
         use_hybrid = os.getenv("SYNAPSE_RAG_HYBRID", "1").lower() in ("1", "true", "yes")
-        use_reranker = os.getenv("SYNAPSE_RAG_RERANKER", "1").lower() in ("1", "true", "yes")
+        # Off by default: the lexical reranker mixes an RRF score (~0.03) with overlap boosts (0-1+), so it
+        # effectively re-sorts by keyword/name overlap. It lowered SWE-bench Acc@5 from 0.73 to 0.21 and the
+        # dev-set recall too (docs/eval/retrieval.md).
+        use_reranker = os.getenv("SYNAPSE_RAG_RERANKER", "0").lower() in ("1", "true", "yes")
         use_intent_expansion = os.getenv("SYNAPSE_RAG_INTENT_EXPANSION", "1").lower() in ("1", "true", "yes")
         grounded_only = os.getenv("SYNAPSE_RAG_GROUNDED_ONLY", "0").lower() in ("1", "true", "yes")
         strong_reranker = os.getenv("SYNAPSE_RAG_STRONG_RERANKER", "0").lower() in ("1", "true", "yes")
