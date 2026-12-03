@@ -10,11 +10,10 @@ import asyncio
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
-# Add backend/core to path
-backend_core = str(Path(__file__).parent.parent / "core")
-sys.path.insert(0, backend_core)
+# Repo root on path so the package imports below resolve (blame lives in backend/git/blame)
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
-from blame.models import (
+from backend.git.blame.models import (
     DeveloperProfile,
     CommitAnalysis,
     CommitType,
@@ -22,7 +21,7 @@ from blame.models import (
     ScoringContext,
     SmartBlameConfig
 )
-from blame.scoring.factors import (
+from backend.git.blame.scoring.factors import (
     CommitFrequencyFactor,
     LinesChangedFactor,
     RefactorDepthFactor,
@@ -33,8 +32,8 @@ from blame.scoring.factors import (
     get_default_factors,
     validate_weights
 )
-from blame.scoring.calculator import ExpertiseScoreCalculator
-from blame.stores.memory import InMemoryStore
+from backend.git.blame.scoring.calculator import ExpertiseScoreCalculator
+from backend.git.blame.stores.memory import InMemoryStore
 
 
 def test_developer_profile():
@@ -286,7 +285,7 @@ async def test_in_memory_store():
 
 def test_local_git_provider():
     """Test LocalGitProvider with actual git repo."""
-    from blame.providers.local_git import LocalGitProvider
+    from backend.git.blame.providers.local_git import LocalGitProvider
     
     repo_path = Path(__file__).parent.parent.parent
     
@@ -309,7 +308,7 @@ def test_local_git_provider():
 
 async def test_smart_blame_analyzer():
     """Test SmartBlameAnalyzer with actual repo."""
-    from blame.analyzer import create_analyzer
+    from backend.git.blame.analyzer import create_analyzer
     
     repo_path = Path(__file__).parent.parent.parent
     

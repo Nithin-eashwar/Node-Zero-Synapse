@@ -34,9 +34,11 @@ class GraphHierarchyApiTests(unittest.TestCase):
         nodes: List[Dict] = payload["nodes"]
         nodes_by_id = {node["id"]: node for node in nodes}
 
-        target_id = r".\backend\api\main.py:load_data"
-        self.assertIn(target_id, nodes_by_id)
-        self.assertTrue(nodes_by_id[target_id].get("file"))
+        # The app is started on the fixture repo (see conftest.py)
+        matches = [n for n in nodes if n.get("name") == "handle_order"]
+        self.assertEqual(len(matches), 1)
+        self.assertIn(matches[0]["id"], nodes_by_id)
+        self.assertTrue(matches[0].get("file", "").replace("\\", "/").endswith("app/api/server.py"))
 
     def test_condensed_graph_has_real_hierarchy(self) -> None:
         full_response = self.client.get("/graph")
